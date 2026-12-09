@@ -7,6 +7,15 @@
   source_path: examples/blockchain/D00_ethereum_poa
   slug: d00-ethereum-poa
   url: "/examples/d00-ethereum-poa/"
+  readme_links:
+  - from: "../../../docs/user_manual/blockchain/accounts.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/blockchain/accounts.md"
+  - from: "../../../seedemu/services/EthereumService/EthereumServer.py"
+    to: "https://github.com/seed-labs/seed-emulator/blob/b27e77cff58ad6b12895bf064237ca10e408cf18/seedemu/services/EthereumService/EthereumServer.py"
+  - from: "../D20_faucet/"
+    to: "/examples/d20-faucet/"
+  - from: "../D21_deploy_contract"
+    to: "/examples/d21-deploy-contract/"
   overview: |-
     ## Overview
 
@@ -19,6 +28,15 @@
   source_path: examples/blockchain/D01_ethereum_pos
   slug: d01-ethereum-pos
   url: "/examples/d01-ethereum-pos/"
+  readme_links:
+  - from: "../D23_validator/"
+    to: "/examples/d23-validator/"
+  - from: "../D10_eth_explorer/"
+    to: "/examples/d10-eth-explorer/"
+  - from: "../D20_faucet/"
+    to: "/examples/d20-faucet/"
+  - from: "../D21_deploy_contract/"
+    to: "/examples/d21-deploy-contract/"
   overview: |-
     ## Overview
 
@@ -37,7 +55,7 @@
   url: "/examples/d10-eth-explorer/"
   readme_links:
   - from: "../../../docker_images/seedemu-ethexplorer"
-    to: https://github.com/seed-labs/seed-emulator/tree/master/docker_images/seedemu-ethexplorer
+    to: https://github.com/seed-labs/seed-emulator/tree/b27e77cff58ad6b12895bf064237ca10e408cf18/docker_images/seedemu-ethexplorer
 - title: Ethereum Faucet
   description: Fund Ethereum accounts with test Ether through a faucet service in
     an emulated blockchain network.
@@ -46,6 +64,15 @@
   source_path: examples/blockchain/D20_faucet
   slug: d20-faucet
   url: "/examples/d20-faucet/"
+  readme_links:
+  - from: "../D00_ethereum_poa/"
+    to: "/examples/d00-ethereum-poa/"
+  - from: "../D01_ethereum_pos/"
+    to: "/examples/d01-ethereum-pos/"
+  - from: "../../../library/blockchain/FaucetHelper.py"
+    to: "https://github.com/seed-labs/seed-emulator/blob/b27e77cff58ad6b12895bf064237ca10e408cf18/library/blockchain/FaucetHelper.py"
+  - from: "../../../docs/developer_manual/blockchain/faucet-user-service.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/developer_manual/blockchain/faucet-user-service.md"
   overview: |-
     ## Overview
 
@@ -58,6 +85,13 @@
   source_path: examples/blockchain/D21_deploy_contract
   slug: d21-deploy-contract
   url: "/examples/d21-deploy-contract/"
+  readme_links:
+  - from: "../D00_ethereum_poa/"
+    to: "/examples/d00-ethereum-poa/"
+  - from: "../D01_ethereum_pos/"
+    to: "/examples/d01-ethereum-pos/"
+  - from: "../../../library/blockchain/UtilityServerHelper.py"
+    to: "https://github.com/seed-labs/seed-emulator/blob/b27e77cff58ad6b12895bf064237ca10e408cf18/library/blockchain/UtilityServerHelper.py"
   overview: |-
     ## Overview
 
@@ -70,6 +104,11 @@
   source_path: examples/blockchain/D22_oracle
   slug: d22-oracle
   url: "/examples/d22-oracle/"
+  readme_links:
+  - from: "../D00_ethereum_poa/"
+    to: "/examples/d00-ethereum-poa/"
+  - from: "../D01_ethereum_pos/"
+    to: "/examples/d01-ethereum-pos/"
   overview: |-
     ## Overview
 

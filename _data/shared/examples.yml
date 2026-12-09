@@ -1,5 +1,8 @@
 # Catalog categories and upstream repository links.
 repository_url: https://github.com/seed-labs/seed-emulator
+source_refs:
+  # Last revision that includes the legacy blockchain examples and their dependencies.
+  blockchain: b27e77cff58ad6b12895bf064237ca10e408cf18
 readme_url: https://github.com/seed-labs/seed-emulator/blob/61acdf4c9699b25b06843ec4aad747108b05924e/README.md
 categories:
 - id: foundations
