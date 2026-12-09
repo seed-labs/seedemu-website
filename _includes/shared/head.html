@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="{{ active_theme.colors.bg }}">
 {% if site.show_theme_picker %}{% include shared/theme-init.html %}{% endif %}
-<title{% if page_title_zh %} data-title-en="{% unless include.home %}{{ page_title | escape }} · {% endunless %}{{ site.title | escape }}"{% endif %}>{% unless include.home %}{{ page_title_zh | default: page_title | escape }} · {% endunless %}{{ site.title | escape }}</title>
+<title{% if page_title_zh %} data-title-zh="{% unless include.home %}{{ page_title_zh | escape }} · {% endunless %}{{ site.title | escape }}"{% endif %}>{% unless include.home %}{{ page_title | escape }} · {% endunless %}{{ site.title | escape }}</title>
 <meta name="description" content="{{ page_description | default: site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:type" content="website">
@@ -20,8 +20,10 @@
 <link rel="stylesheet" href="{{ '/css/language.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script>
   try {
-    if (localStorage.getItem('seed-site-language') === 'en') {
-      document.documentElement.dataset.siteLanguage = 'en';
+    if (localStorage.getItem('seed-site-language') === 'zh') {
+      const root = document.documentElement;
+      root.dataset.siteLanguage = 'zh';
+      if (root.hasAttribute('data-localized-page')) root.lang = 'zh-CN';
     }
   } catch (error) {}
 </script>

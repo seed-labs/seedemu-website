@@ -16,7 +16,7 @@
   <section class="emulator-section emulator-overview-section" id="overview" aria-label="{{ project_info.title | escape }} introduction">
     <div class="emulator-overview">
       {% if project_data.card.image %}
-        <img class="emulator-overview-image" src="{{ project_data.card.image | relative_url }}" alt="{{ project_data.card.image_alt_zh | default: project_data.card.image_alt | escape }}" data-zh-alt="{{ project_data.card.image_alt_zh | default: project_data.card.image_alt | escape }}" data-en-alt="{{ project_data.card.image_alt | escape }}" width="800" height="500">
+        <img class="emulator-overview-image" src="{{ project_data.card.image | relative_url }}" alt="{{ project_data.card.image_alt | escape }}" data-zh-alt="{{ project_data.card.image_alt_zh | default: project_data.card.image_alt | escape }}" data-en-alt="{{ project_data.card.image_alt | escape }}" width="800" height="500">
       {% endif %}
       {% if project_info.overview_zh %}
         <div lang="zh-CN" data-language-block="zh">{{ project_info.overview_zh }}</div>

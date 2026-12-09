@@ -5,9 +5,9 @@
     {% comment %}Internet project card.{% endcomment %}
     <article class="portal-project">
       {% comment %}Show the project image, or a generic placeholder if none is available.{% endcomment %}
-      <a class="portal-project-image{% unless site.data.internet.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.internet.card.url | relative_url }}" aria-label="{{ site.data.internet.card.title_zh | escape }}" data-zh-label="{{ site.data.internet.card.title_zh | escape }}" data-en-label="{{ site.data.internet.card.title | escape }}">
+      <a class="portal-project-image{% unless site.data.internet.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.internet.card.url | relative_url }}" aria-label="{{ site.data.internet.card.title | escape }}" data-zh-label="{{ site.data.internet.card.title_zh | escape }}" data-en-label="{{ site.data.internet.card.title | escape }}">
         {% if site.data.internet.card.image %}
-          <img src="{{ site.data.internet.card.image | relative_url }}" alt="{{ site.data.internet.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.internet.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.internet.card.image_alt | escape }}" width="480" height="300">
+          <img src="{{ site.data.internet.card.image | relative_url }}" alt="{{ site.data.internet.card.image_alt | escape }}" data-zh-alt="{{ site.data.internet.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.internet.card.image_alt | escape }}" width="480" height="300">
           {% include single-use/home/project-motion.html project="internet" %}
         {% else %}
           {% include shared/icon.html name="globe" %}
@@ -30,9 +30,9 @@
     {% comment %}Satellite project card.{% endcomment %}
     <article class="portal-project">
       {% comment %}Show the project image, or a generic placeholder if none is available.{% endcomment %}
-      <a class="portal-project-image{% unless site.data.satellite.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.satellite.card.url | relative_url }}" aria-label="{{ site.data.satellite.card.title_zh | escape }}" data-zh-label="{{ site.data.satellite.card.title_zh | escape }}" data-en-label="{{ site.data.satellite.card.title | escape }}">
+      <a class="portal-project-image{% unless site.data.satellite.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.satellite.card.url | relative_url }}" aria-label="{{ site.data.satellite.card.title | escape }}" data-zh-label="{{ site.data.satellite.card.title_zh | escape }}" data-en-label="{{ site.data.satellite.card.title | escape }}">
         {% if site.data.satellite.card.image %}
-          <img src="{{ site.data.satellite.card.image | relative_url }}" alt="{{ site.data.satellite.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.satellite.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.satellite.card.image_alt | escape }}" width="480" height="300">
+          <img src="{{ site.data.satellite.card.image | relative_url }}" alt="{{ site.data.satellite.card.image_alt | escape }}" data-zh-alt="{{ site.data.satellite.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.satellite.card.image_alt | escape }}" width="480" height="300">
           {% include single-use/home/project-motion.html project="satellite" %}
         {% else %}
           {% include shared/icon.html name="globe" %}
@@ -48,9 +48,9 @@
     {% comment %}Blockchain project card.{% endcomment %}
     <article class="portal-project">
       {% comment %}Show the project image, or a generic placeholder if none is available.{% endcomment %}
-      <a class="portal-project-image{% unless site.data.blockchain.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.blockchain.card.url | relative_url }}" aria-label="{{ site.data.blockchain.card.title_zh | escape }}" data-zh-label="{{ site.data.blockchain.card.title_zh | escape }}" data-en-label="{{ site.data.blockchain.card.title | escape }}">
+      <a class="portal-project-image{% unless site.data.blockchain.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.blockchain.card.url | relative_url }}" aria-label="{{ site.data.blockchain.card.title | escape }}" data-zh-label="{{ site.data.blockchain.card.title_zh | escape }}" data-en-label="{{ site.data.blockchain.card.title | escape }}">
         {% if site.data.blockchain.card.image %}
-          <img src="{{ site.data.blockchain.card.image | relative_url }}" alt="{{ site.data.blockchain.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.blockchain.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.blockchain.card.image_alt | escape }}" width="480" height="300">
+          <img src="{{ site.data.blockchain.card.image | relative_url }}" alt="{{ site.data.blockchain.card.image_alt | escape }}" data-zh-alt="{{ site.data.blockchain.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.blockchain.card.image_alt | escape }}" width="480" height="300">
           {% include single-use/home/project-motion.html project="blockchain" %}
         {% else %}
           {% include shared/icon.html name="globe" %}
@@ -66,7 +66,7 @@
     {% comment %}EmuVista project card.{% endcomment %}
     <article class="portal-project">
       <a class="portal-project-image" href="{{ site.data.emuvista.card.url | relative_url }}" aria-label="{{ site.data.emuvista.card.title | escape }}">
-        <img src="{{ site.data.emuvista.card.image | relative_url }}" alt="{{ site.data.emuvista.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.emuvista.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.emuvista.card.image_alt | escape }}" width="800" height="500">
+        <img src="{{ site.data.emuvista.card.image | relative_url }}" alt="{{ site.data.emuvista.card.image_alt | escape }}" data-zh-alt="{{ site.data.emuvista.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.emuvista.card.image_alt | escape }}" width="800" height="500">
       </a>
       <p class="portal-project-category">{% include shared/localized.html zh=site.data.emuvista.card.category_zh en=site.data.emuvista.card.category %}</p>
       <h3><a href="{{ site.data.emuvista.card.url | relative_url }}"><span lang="en">{{ site.data.emuvista.card.title | escape }}</span></a></h3>
@@ -76,7 +76,7 @@
     {% comment %}Yesterday Once More project card.{% endcomment %}
     <article class="portal-project">
       <a class="portal-project-image" href="{{ site.data.yom.card.url | relative_url }}" aria-label="{{ site.data.yom.card.title | escape }}">
-        <img src="{{ site.data.yom.card.image | relative_url }}" alt="{{ site.data.yom.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.yom.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.yom.card.image_alt | escape }}" width="800" height="450">
+        <img src="{{ site.data.yom.card.image | relative_url }}" alt="{{ site.data.yom.card.image_alt | escape }}" data-zh-alt="{{ site.data.yom.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.yom.card.image_alt | escape }}" width="800" height="450">
       </a>
       <p class="portal-project-category">{% include shared/localized.html zh=site.data.yom.card.category_zh en=site.data.yom.card.category %}</p>
       <h3><a href="{{ site.data.yom.card.url | relative_url }}"><span lang="en">{{ site.data.yom.card.title | escape }}</span></a></h3>

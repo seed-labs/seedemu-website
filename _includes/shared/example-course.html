@@ -4,7 +4,7 @@
 {% assign readme_document = site.example_readmes | where: 'slug', lesson.slug | first %}
 {% assign readme_source_url = site.data.shared.examples.repository_url | append: '/blob/master/' | append: lesson.source_path | append: '/README.md' %}
 <div class="container examples-page example-course">
-  <nav class="portal-breadcrumb" aria-label="页面路径" data-zh-label="页面路径" data-en-label="Breadcrumb"><a href="{{ project_info.url | relative_url }}">{% include shared/localized.html zh=project_card.title_zh en=project_info.title %}</a><span aria-hidden="true">/</span><a href="{{ example_catalog_url | relative_url }}">{% include shared/localized.html zh="项目示例" en="Examples" %}</a><span aria-hidden="true">/</span><span aria-current="page">{{ lesson.code }}</span></nav>
+  <nav class="portal-breadcrumb" aria-label="Breadcrumb" data-zh-label="页面路径" data-en-label="Breadcrumb"><a href="{{ project_info.url | relative_url }}">{% include shared/localized.html zh=project_card.title_zh en=project_info.title %}</a><span aria-hidden="true">/</span><a href="{{ example_catalog_url | relative_url }}">{% include shared/localized.html zh="项目示例" en="Examples" %}</a><span aria-hidden="true">/</span><span aria-current="page">{{ lesson.code }}</span></nav>
   <div class="lesson-workspace">
     <article class="lesson-content">
       <div class="lesson-heading">

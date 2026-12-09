@@ -3,15 +3,14 @@
 {% assign project_info = page %}
 {% assign page_title = page.title %}
 {% assign page_title_zh = page.title_zh %}
-{% assign page_description = page.description_zh | default: page.description %}
+{% assign page_description = page.description | default: page.description_zh %}
 {% assign deck_zh = project_data.deck_zh %}
 {% if deck_zh %}
   {% assign page_title_zh = project_data.card.title_zh | default: page.title %}
-  {% assign page_description = deck_zh.description %}
 {% endif %}
 {% assign active_theme = site.data.shared.themes | where: 'id', site.portal_theme | first | default: site.data.shared.themes.first %}
 <!doctype html>
-<html{% if page_title_zh %} lang="zh-CN" data-localized-page{% else %} lang="en"{% endif %} data-portal-theme="{{ active_theme.id }}">
+<html lang="en"{% if page_title_zh %} data-localized-page{% endif %} data-portal-theme="{{ active_theme.id }}">
   <head>
     {% include shared/head.html project=true %}
     {% if page.deck_sections %}
