@@ -45,9 +45,10 @@
               {% endif %}
             </div>
             {% if slide.figure %}
+              {% assign figure_url = slide.figure.src_en | default: slide.figure.src | relative_url %}
               <figure class="deck-figure{% if slide.figure.portrait %} deck-figure-portrait{% endif %}">
-                <a href="{{ slide.figure.src | relative_url }}">
-                  <img src="{{ slide.figure.src | relative_url }}" alt="{{ slide.figure.alt | escape }}"
+                <a href="{{ figure_url }}"{% if slide.figure.src_en %} data-zh-image="{{ slide.figure.src | relative_url }}" data-en-image="{{ figure_url }}"{% endif %}>
+                  <img src="{{ figure_url }}" alt="{{ slide.figure.alt | escape }}"
                     data-zh-alt="{{ slide_zh.figure.alt | default: slide.figure.alt | escape }}" data-en-alt="{{ slide.figure.alt | escape }}"
                     width="{{ slide.figure.width }}" height="{{ slide.figure.height }}" loading="lazy" decoding="async">
                 </a>

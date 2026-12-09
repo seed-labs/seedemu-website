@@ -168,6 +168,8 @@ layout: null
 .emulator-resource h3 { font-size: 16px; font-weight: 600; }
 .emulator-resource h3 a:hover { color: var(--accent); text-decoration: underline; }
 .emulator-resource p { font-size: 14px; color: var(--muted); margin-top: 5px; }
+.emulator-resource p.emulator-resource-note { font-size: 12px; }
+.emulator-resource-note a { color: var(--accent); text-decoration: underline; }
 .emulator-resource > a { justify-self: end; display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: var(--accent); font-weight: 600; padding: 8px 0; }
 .emulator-resource > a:hover { text-decoration: underline; }
 .emulator-resource .icon { width: 16px; height: 16px; }
