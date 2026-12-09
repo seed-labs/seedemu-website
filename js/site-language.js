@@ -17,6 +17,12 @@
     document.querySelectorAll('[data-zh-alt]').forEach(image => {
       image.alt = language === 'en' ? image.dataset.enAlt : image.dataset.zhAlt;
     });
+    document.querySelectorAll('[data-zh-image]').forEach(link => {
+      const url = language === 'en' ? link.dataset.enImage : link.dataset.zhImage;
+      if (link.getAttribute('href') === url) return;
+      link.setAttribute('href', url);
+      link.querySelector('img').src = url;
+    });
     document.dispatchEvent(new Event('site-language-change'));
   }
 

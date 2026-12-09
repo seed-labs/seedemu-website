@@ -1,16 +1,24 @@
-{% comment %}Resource entry: show an open link when a URL exists, otherwise Coming soon.{% endcomment %}
+{% comment %}Resource entry: show a link or a note, with Coming soon as the fallback.{% endcomment %}
 {% assign resource_url = include.url | default: include.resource.url %}
 <li class="emulator-resource">
   <span class="emulator-resource-type">{{ include.resource.type }}</span>
   <div>
     <h3>{% if resource_url %}<a href="{{ resource_url | relative_url }}">{{ include.resource.title }}</a>{% else %}{{ include.resource.title }}{% endif %}</h3>
     <p>{{ include.resource.description }}</p>
+    {% if include.resource.note %}
+      <p class="emulator-resource-note">
+        {% include shared/localized.html zh=include.resource.note_zh en=include.resource.note %}
+        {% if include.resource.contact_email %}
+          <a href="mailto:{{ include.resource.contact_email | escape }}">{{ include.resource.contact_email | escape }}</a>
+        {% endif %}
+      </p>
+    {% endif %}
   </div>
   {% if resource_url %}
     <a href="{{ resource_url | relative_url }}" aria-label="Open {{ include.resource.title | escape }} ({{ include.resource.type }})">
       {% include shared/localized.html zh="打开" en="Open" %} {% include shared/icon.html name="external" %}
     </a>
-  {% else %}
+  {% elsif include.resource.note == nil %}
     <span class="emulator-resource-pending">{% include shared/localized.html zh="即将发布" en="Coming soon" %}</span>
   {% endif %}
 </li>

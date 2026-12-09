@@ -20,10 +20,20 @@
         </nav>
         <article class="lesson-content readme-content">
           <div class="readme-toolbar">
-            {% if page.url == manual_root %}<a href="{{ '/' | relative_url }}">{% include shared/localized.html zh="← 返回首页" en="← Back to home" %}</a>{% else %}<a href="{{ manual_root_url }}">{% include shared/localized.html zh="← 可视化指南" en="← All visualization guides" %}</a>{% endif %}
+            {% if page.url == manual_root %}
+              <a href="{{ '/' | relative_url }}">{% include shared/localized.html zh="← 返回首页" en="← Back to home" %}</a>
+            {% else %}
+              <a href="{{ manual_root_url }}">{% include shared/localized.html zh="← 可视化指南" en="← All visualization guides" %}</a>
+            {% endif %}
             <a href="{{ page.source_url | escape }}">{% include shared/localized.html zh="在 GitHub 查看" en="View on GitHub" %} {% include shared/icon.html name="external" %}</a>
           </div>
-          <div class="lesson-prose readme-prose">{{ content | replace: original_href, resolved_href }}</div>
+          <div class="lesson-prose readme-prose">
+            {{ content | replace: original_href, resolved_href }}
+            {% if page.url == manual_root %}
+              {% assign faq = site.pages | where: 'source_path', 'docs/user-manual/Q&A.md' | first %}
+              {% if faq %}<p><a href="{{ faq.url | relative_url | escape }}">Frequently Asked Questions (FAQ)</a></p>{% endif %}
+            {% endif %}
+          </div>
         </article>
       </div>
     </main>
