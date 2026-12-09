@@ -1,9 +1,9 @@
-[data-language-text="en"],
-[data-language-block="en"],
-html[data-site-language="en"] [data-language-text="zh"],
-html[data-site-language="en"] [data-language-block="zh"] { display: none; }
-html[data-site-language="en"] [data-language-text="en"] { display: inline; }
-html[data-site-language="en"] [data-language-block="en"] { display: block; }
+[data-language-text="zh"],
+[data-language-block="zh"],
+html[data-site-language="zh"] [data-language-text="en"],
+html[data-site-language="zh"] [data-language-block="en"] { display: none; }
+html[data-site-language="zh"] [data-language-text="zh"] { display: inline; }
+html[data-site-language="zh"] [data-language-block="zh"] { display: block; }
 
 .portal-footer-display {
   display: flex;

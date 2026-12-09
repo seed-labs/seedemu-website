@@ -47,7 +47,7 @@
             {% if slide.figure %}
               <figure class="deck-figure{% if slide.figure.portrait %} deck-figure-portrait{% endif %}">
                 <a href="{{ slide.figure.src | relative_url }}">
-                  <img src="{{ slide.figure.src | relative_url }}" alt="{{ slide_zh.figure.alt | default: slide.figure.alt | escape }}"
+                  <img src="{{ slide.figure.src | relative_url }}" alt="{{ slide.figure.alt | escape }}"
                     data-zh-alt="{{ slide_zh.figure.alt | default: slide.figure.alt | escape }}" data-en-alt="{{ slide.figure.alt | escape }}"
                     width="{{ slide.figure.width }}" height="{{ slide.figure.height }}" loading="lazy" decoding="async">
                 </a>

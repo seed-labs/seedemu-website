@@ -1,10 +1,10 @@
 {% comment %}Example catalog shell with catalog styles and filtering behavior.{% endcomment %}
 {% assign page_title = page.title %}
 {% assign page_title_zh = page.title_zh %}
-{% assign page_description = page.description_zh | default: page.description %}
+{% assign page_description = page.description | default: page.description_zh %}
 {% assign active_theme = site.data.shared.themes | where: 'id', site.portal_theme | first | default: site.data.shared.themes.first %}
 <!doctype html>
-<html lang="zh-CN" data-localized-page data-portal-theme="{{ active_theme.id }}">
+<html lang="en" data-localized-page data-portal-theme="{{ active_theme.id }}">
   <head>{% include shared/head.html examples=true %}</head>
   <body class="is-portal">
     <a class="skip-link" href="#main">{% include shared/localized.html zh="跳到正文" en="Skip to content" %}</a>

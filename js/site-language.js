@@ -1,8 +1,8 @@
 (() => {
   'use strict';
   const root = document.documentElement;
-  const title = document.querySelector('title[data-title-en]');
-  const chineseTitle = title?.textContent;
+  const title = document.querySelector('title[data-title-zh]');
+  const englishTitle = title?.textContent;
   const controls = document.querySelector('[data-display-controls]');
   const languageButton = controls?.querySelector('[data-language-toggle]');
   const fullscreenButton = controls?.querySelector('[data-fullscreen-toggle]');
@@ -10,7 +10,7 @@
   function setLanguage(language) {
     root.dataset.siteLanguage = language;
     if (root.hasAttribute('data-localized-page')) root.lang = language === 'en' ? 'en' : 'zh-CN';
-    if (title) document.title = language === 'en' ? title.dataset.titleEn : chineseTitle;
+    if (title) document.title = language === 'zh' ? title.dataset.titleZh : englishTitle;
     document.querySelectorAll('[data-zh-label]').forEach(element => {
       element.setAttribute('aria-label', language === 'en' ? element.dataset.enLabel : element.dataset.zhLabel);
     });
@@ -20,7 +20,7 @@
     document.dispatchEvent(new Event('site-language-change'));
   }
 
-  setLanguage(root.dataset.siteLanguage === 'en' ? 'en' : 'zh');
+  setLanguage(root.dataset.siteLanguage === 'zh' ? 'zh' : 'en');
   if (!controls) return;
   controls.hidden = false;
   languageButton.addEventListener('click', () => {

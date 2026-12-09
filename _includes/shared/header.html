@@ -3,7 +3,7 @@
 <header class="site-header portal-header">
   <div class="container header-inner">
     {% comment %}Brand link to the homepage.{% endcomment %}
-    <a class="portal-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} 首页" data-zh-label="{{ site.title | escape }} 首页" data-en-label="{{ site.title | escape }} home">
+    <a class="portal-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home" data-zh-label="{{ site.title | escape }} 首页" data-en-label="{{ site.title | escape }} home">
       {% if page.project == 'satellite' or page.parent_project == 'satellite' %}
         <span class="portal-brand-logo portal-brand-logo-skyseed">
           <img src="{{ '/assets/images/satellite/skyseed-logo-transparent.png' | relative_url }}" alt="SkySEED Satellite Network Emulation" width="2103" height="675">
