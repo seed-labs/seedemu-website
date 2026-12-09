@@ -136,8 +136,10 @@ bundle exec jekyll build
 ```
 
 The script reads the three project example lists and downloads only each
-`source_path/README.md` from `seed-labs/seed-emulator` on `master`. It writes the
-unchanged Markdown to `pages/examples/_example_readmes/<slug>.md`, preceded by:
+`source_path/README.md` from `seed-labs/seed-emulator`. The importer and the
+View on GitHub links use `master` unless `_data/shared/examples.yml` pins that
+project to an earlier revision, as it does for the legacy blockchain examples.
+The script writes unchanged Markdown to `pages/examples/_example_readmes/<slug>.md`, preceded by:
 
 ```yaml
 ---

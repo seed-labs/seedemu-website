@@ -13,3 +13,5 @@
 {% endfor %}
 {% assign project_info = site.pages | where: 'project', lesson_project | first %}
 {% assign example_catalog_url = project_info.url | append: 'examples/' %}
+{% assign example_source_ref = site.data.shared.examples.source_refs[lesson_project] | default: 'master' %}
+{% assign readme_source_url = site.data.shared.examples.repository_url | append: '/blob/' | append: example_source_ref | append: '/' | append: lesson.source_path | append: '/README.md' %}

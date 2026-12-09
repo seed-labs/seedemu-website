@@ -7,6 +7,19 @@
   source_path: examples/basic/A00_simple_as
   slug: a00-simple-as
   url: "/examples/a00-simple-as/"
+  readme_links:
+  - from: "../manual.md#create-network-with-prefix"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/as.md#overwrite-the-default-network-prefix-assignment"
+  - from: "/docs/user_manual/manual.md#create-network-with-prefix"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/as.md#overwrite-the-default-network-prefix-assignment"
+  - from: "/docs/user_manual/component.md#virtual-node-binding"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/component.md#binding-and-filter"
+  - from: "/docs/user_manual/bgp_peering.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/bgp.md"
+  - from: "/docs/user_manual/manual.md#rendering"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/overall_flow.md#adding-layers-and-conduct-rendering"
+  - from: "/docs/user_manual/compiler.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/compiler.md"
   overview: |-
     ## Overview
 
@@ -143,6 +156,13 @@
   source_path: examples/internet/B25_pki
   slug: b25-pki
   url: "/examples/b25-pki/"
+  readme_links:
+  - from: "./ACME.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/examples/internet/B25_pki/ACME.md"
+  - from: "../../docs/developer_manual/11-ca-service.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/developer_manual/11-ca-service.md"
+  - from: "../../docs/user_manual/internet/ca.md"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/docs/user_manual/internet/ca.md"
   overview: |-
     ## Overview
 
@@ -155,6 +175,13 @@
   source_path: examples/internet/B26_ipfs_kubo
   slug: b26-ipfs-kubo
   url: "/examples/b26-ipfs-kubo/"
+  readme_links:
+  - from: "../../B00-mini-internet/README.md"
+    to: "/examples/b00-mini-internet/"
+  - from: "../06-mini-internet/README.md"
+    to: "/examples/b00-mini-internet/"
+  - from: "base-component.py"
+    to: "https://github.com/seed-labs/seed-emulator/blob/master/examples/internet/B26_ipfs_kubo/base_component.py"
   overview: |-
     ## Overview
 
