@@ -3,13 +3,14 @@
 {% assign page_description = page.description %}
 {% assign active_theme = site.data.shared.themes | where: 'id', site.portal_theme | first | default: site.data.shared.themes.first %}
 <!doctype html>
-<html lang="en" data-portal-theme="{{ active_theme.id }}">
+<html lang="zh-CN" data-localized-page data-portal-theme="{{ active_theme.id }}">
   <head>{% include shared/head.html home=true %}</head>
   <body class="is-portal is-home">
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">{% include shared/localized.html zh="跳到正文" en="Skip to content" %}</a>
     {% include shared/header.html home=true %}
     <main id="main">{{ content }}</main>
     {% include shared/footer.html %}
     {% include shared/scripts.html %}
+    <script src="{{ '/js/home-project-motion.js' | relative_url }}" defer></script>
   </body>
 </html>

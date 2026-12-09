@@ -1,0 +1,12 @@
+# Homepage card only; independent from the project detail description.
+title: Yesterday Once More
+url: "/yom/"
+image: "/assets/images/yom/yesterday-once-more.webp"
+image_alt: A network experiment platform with attack paths, monitoring panels, and a replay timeline
+category: Historical Internet incidents
+description: Recreate and study historical Internet attacks and incidents in
+  controlled lab environments. Turn past events into reproducible experiments
+  for networking and security research.
+category_zh: 历史互联网事件
+description_zh: 把互联网历史事件整理为可重复的实验，帮助学习者分析现象、机制和经验。
+image_alt_zh: 连接互联网历史事件的网络示意图

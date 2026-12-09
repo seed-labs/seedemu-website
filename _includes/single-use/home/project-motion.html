@@ -1,0 +1,18 @@
+{% comment %}Paths trace the connections on the corresponding 8:5 card images.{% endcomment %}
+<svg class="portal-project-motion portal-project-motion-{{ include.project }}" viewBox="0 0 480 300" width="480" height="300" fill="none" aria-hidden="true" focusable="false">
+  {% case include.project %}
+  {% when 'internet' %}
+    <path pathLength="100" d="M135 107 C156 118 181 118 201 108 S231 92 249 94" />
+    <path pathLength="100" d="M328 82 C353 63 386 68 408 91 C416 101 418 116 411 128" />
+    <path pathLength="100" d="M0 120 C21 135 44 135 66 118" />
+    <path pathLength="100" d="M411 128 C430 142 456 140 480 125" />
+  {% when 'satellite' %}
+    <path pathLength="100" d="M85 113 L235 70" />
+    <path pathLength="100" d="M271 89 L403 143" />
+    <path pathLength="100" d="M406 160 L374 235" />
+  {% when 'blockchain' %}
+    <path pathLength="100" d="M207 154 L238 139" />
+    <path pathLength="100" d="M315 100 L332 91" />
+    <path pathLength="100" d="M391 62 L411 49" />
+  {% endcase %}
+</svg>
