@@ -8,6 +8,7 @@
       <a class="portal-project-image{% unless site.data.internet.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.internet.card.url | relative_url }}" aria-label="{{ site.data.internet.card.title_zh | escape }}" data-zh-label="{{ site.data.internet.card.title_zh | escape }}" data-en-label="{{ site.data.internet.card.title | escape }}">
         {% if site.data.internet.card.image %}
           <img src="{{ site.data.internet.card.image | relative_url }}" alt="{{ site.data.internet.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.internet.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.internet.card.image_alt | escape }}" width="480" height="300">
+          {% include single-use/home/project-motion.html project="internet" %}
         {% else %}
           {% include shared/icon.html name="globe" %}
           <span>{% include shared/localized.html zh=site.data.internet.card.title_zh en=site.data.internet.card.title %}</span><small>Project preview coming soon</small>
@@ -32,6 +33,7 @@
       <a class="portal-project-image{% unless site.data.satellite.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.satellite.card.url | relative_url }}" aria-label="{{ site.data.satellite.card.title_zh | escape }}" data-zh-label="{{ site.data.satellite.card.title_zh | escape }}" data-en-label="{{ site.data.satellite.card.title | escape }}">
         {% if site.data.satellite.card.image %}
           <img src="{{ site.data.satellite.card.image | relative_url }}" alt="{{ site.data.satellite.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.satellite.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.satellite.card.image_alt | escape }}" width="480" height="300">
+          {% include single-use/home/project-motion.html project="satellite" %}
         {% else %}
           {% include shared/icon.html name="globe" %}
           <span>{% include shared/localized.html zh=site.data.satellite.card.title_zh en=site.data.satellite.card.title %}</span><small>Project preview coming soon</small>
@@ -49,6 +51,7 @@
       <a class="portal-project-image{% unless site.data.blockchain.card.image %} portal-project-placeholder{% endunless %}" href="{{ site.data.blockchain.card.url | relative_url }}" aria-label="{{ site.data.blockchain.card.title_zh | escape }}" data-zh-label="{{ site.data.blockchain.card.title_zh | escape }}" data-en-label="{{ site.data.blockchain.card.title | escape }}">
         {% if site.data.blockchain.card.image %}
           <img src="{{ site.data.blockchain.card.image | relative_url }}" alt="{{ site.data.blockchain.card.image_alt_zh | escape }}" data-zh-alt="{{ site.data.blockchain.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.blockchain.card.image_alt | escape }}" width="480" height="300">
+          {% include single-use/home/project-motion.html project="blockchain" %}
         {% else %}
           {% include shared/icon.html name="globe" %}
           <span>{% include shared/localized.html zh=site.data.blockchain.card.title_zh en=site.data.blockchain.card.title %}</span><small>Project preview coming soon</small>

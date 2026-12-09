@@ -68,8 +68,24 @@ layout: null
 .portal-project:hover { border-color: var(--line-strong); box-shadow: 0 8px 24px var(--portal-shadow-hover); }
 .portal-project > :not(.portal-project-image) { margin-left: 6px; margin-right: 6px; }
 .portal-project h3 { font-size: 19px; line-height: 1.35; overflow-wrap: anywhere; }
-.portal-project-image { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface); border-radius: 6px; }
+.portal-project-image { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface); border-radius: 6px; }
 .portal-project-image img { width: 100%; height: 100%; object-fit: cover; }
+.portal-project-motion { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.portal-project-motion-internet { color: #eeffe0; --motion-glow: #55ff94; --motion-speed: 1.45s; --motion-step: 250ms; }
+.portal-project-motion-satellite { color: #ecfcff; --motion-glow: #65c8ff; --motion-speed: 1.05s; --motion-step: 475ms; }
+.portal-project-motion-blockchain { color: #fff6cf; --motion-glow: #ffc460; --motion-speed: .8s; --motion-step: 240ms; }
+.portal-project-motion path { opacity: 0; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 32 102; filter: drop-shadow(0 0 1.5px var(--motion-glow)) drop-shadow(0 0 4.5px var(--motion-glow)); }
+.portal-project-motion path:nth-child(2) { --motion-delay: var(--motion-step); }
+.portal-project-motion path:nth-child(3) { --motion-delay: calc(2 * var(--motion-step)); }
+.portal-project-motion path:nth-child(4) { --motion-delay: calc(3 * var(--motion-step)); }
+@media (prefers-reduced-motion: no-preference) {
+  .portal-project-image.is-motion-playing .portal-project-motion path { animation: portal-project-signal var(--motion-speed) linear var(--motion-delay, 0ms) both; }
+}
+@keyframes portal-project-signal {
+  0% { opacity: 0; stroke-dashoffset: 32; }
+  16%, 84% { opacity: 1; }
+  100% { opacity: 0; stroke-dashoffset: -100; }
+}
 .portal-project-placeholder { background: var(--surface); color: var(--accent); flex-direction: column; gap: 12px; }
 .portal-project-placeholder .icon { width: 40px; height: 40px; }
 .portal-project-placeholder > span { font-size: 14px; font-weight: 600; text-align: center; padding-inline: 16px; }

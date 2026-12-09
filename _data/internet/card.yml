@@ -2,12 +2,12 @@
 title: SEED Internet Emulator
 title_zh: SEED互联网仿真器
 url: "/internet-emulator/"
-image: "/assets/images/internet/internet-topology-green-small.webp"
-image_alt: Emerald-green network links connecting routers, switches, and servers
+image: "/assets/images/internet/global-internet-backbone.webp"
+image_alt: A world map showing Internet exchange points connected by land and undersea fiber routes
 category: Internet infrastructure
 description: Create an emulated Internet with autonomous systems, BGP routing, DNS,
   and real applications. Use a programmable, container-based environment for networking
   and security experiments.
 category_zh: 互联网基础设施
 description_zh: 用自治系统、BGP 路由、DNS 与真实应用搭建可编程的互联网，开展网络和安全实验。
-image_alt_zh: 多个路由器、交换机和服务器通过绿色链路相连
+image_alt_zh: 世界地图上，多个互联网交换节点通过陆地和海底光缆相连
