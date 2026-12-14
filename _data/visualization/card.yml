@@ -1,0 +1,9 @@
+title: Visualization
+url: "/visualization/"
+image: "/assets/images/internet/internetmap-preview.webp"
+image_alt: A globe with glowing arcs connecting network hubs across continents
+image_alt_zh: 三维地球上，发光的弧线连接各大洲的网络枢纽
+category: Network tools
+category_zh: 网络工具
+description: Explore emulated networks with 3D and 2D maps, topology diagrams, and traffic replay.
+description_zh: 通过三维与二维地图、拓扑图和流量回放观察仿真网络。

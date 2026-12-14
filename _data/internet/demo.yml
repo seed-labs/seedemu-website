@@ -78,5 +78,5 @@ chapters:
   - { number: "09", title: Global use, title_zh: 全球使用案例 }
 
 videos:
-  - { id: dns, file: dns-runtime, title: From a node to a DNS service, title_zh: 从单节点切换到 DNS 服务 }
-  - { id: kubernetes, file: kubernetes-runtime, title: Kubernetes deployment, title_zh: Kubernetes 部署演示 }
+  - { id: dns, duration: 10, title: From a node to a DNS service, title_zh: 从单节点切换到 DNS 服务 }
+  - { id: kubernetes, duration: 4, title: Kubernetes deployment, title_zh: Kubernetes 部署演示 }

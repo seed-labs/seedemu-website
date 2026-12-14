@@ -5,17 +5,6 @@
   margin-top: 26px;
 }
 .internet-media { min-width: 0; margin: 0; }
-.internet-media-screen {
-  position: relative;
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: #10181a;
-  object-fit: contain;
-}
 .internet-media figcaption {
   margin-bottom: 8px;
   color: var(--text);
@@ -53,63 +42,6 @@
   width: 100%;
   height: 100%;
 }
-.internet-player-controls {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 12px;
-  padding: 4px 8px;
-  border: 1px solid #49676a;
-  border-radius: 6px;
-  background: #183336;
-  color: white;
-}
-.internet-player-controls button {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 36px;
-  height: 36px;
-  border: 0;
-  border-radius: 4px;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}
-.internet-player-controls button[hidden] { display: none; }
-.internet-player-controls button:hover,
-.internet-player-controls button:focus-visible { background: #285255; }
-.internet-player-controls button:focus-visible,
-.internet-player-controls input:focus-visible { outline: 2px solid #abdfd4; outline-offset: 1px; }
-.internet-player-controls .icon { display: block; width: 18px; height: 18px; }
-.internet-player-controls input {
-  flex: 1;
-  width: 100%;
-  min-width: 40px;
-  height: 30px;
-  margin: 0 2px;
-  accent-color: #abdfd4;
-  cursor: pointer;
-}
-.internet-player-time {
-  flex: none;
-  min-width: 65px;
-  text-align: right;
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-.internet-architecture-player:fullscreen {
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  overflow: auto;
-  margin: 0;
-  padding: 16px;
-  background: var(--bg);
-}
-.internet-architecture-player:fullscreen > * { width: min(100%, 1460px); }
-.internet-architecture-player:fullscreen::backdrop { background: var(--bg); }
 
 #architecture:has(.internet-architecture-visual) .deck-points {
   grid-template-columns: repeat(3, minmax(0, 1fr));

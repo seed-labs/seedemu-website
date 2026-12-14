@@ -11,20 +11,7 @@
         <svg viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true"></svg>
       </div>
     </div>
-    <div class="internet-player-controls" data-clip-controls role="group" aria-label="Animation playback">
-      <button type="button" data-clip-toggle title="Play animation" aria-label="Play animation">
-        <i class="fa fa-play" aria-hidden="true"></i>
-      </button>
-      <button type="button" data-clip-restart title="Restart animation" aria-label="Restart animation">
-        <i class="fa fa-repeat" aria-hidden="true"></i>
-      </button>
-      <input type="range" data-clip-seek min="0" max="12" step="0.1" value="0" aria-label="Animation progress" aria-valuetext="0:00 / 0:12">
-      <span class="internet-player-time" data-clip-time aria-hidden="true">0:00 / 0:12</span>
-      <button type="button" data-clip-fullscreen title="Full screen" aria-label="Full screen" hidden>
-        <span data-clip-expand>{% include shared/icon.html name="maximize" %}</span>
-        <span data-clip-contract hidden>{% include shared/icon.html name="minimize" %}</span>
-      </button>
-    </div>
+    {% include shared/clip-controls.html duration=12 %}
   </div>
 {% when "university" %}
   <ul class="internet-application-grid">

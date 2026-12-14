@@ -87,6 +87,19 @@
           {% if page.emuvista_demo and slide.demo %}
             {% include emuvista-demo/section.html kind=slide.demo %}
           {% endif %}
+          {% if slide.demo == 'link-selection' %}
+            <div class="deck-recordings">
+              <div class="deck-recording" data-clip="link-selection">
+                <div data-clip-stage role="img" aria-label="Link selection model demonstration"
+                  data-en-label="Link selection model demonstration" data-zh-label="连接模型切换示意">
+                  <canvas width="1920" height="1080" aria-hidden="true"></canvas>
+                  <img hidden data-brand="skyseed" src="{{ '/assets/demo/skyseed/brand-seed.png' | relative_url }}" alt="">
+                  <img hidden data-brand="lab" src="{{ '/assets/demo/skyseed/brand-lab.png' | relative_url }}" alt="">
+                </div>
+                {% include shared/clip-controls.html duration=7.8 %}
+              </div>
+            </div>
+          {% endif %}
           {% if slide.recordings %}
             <div class="deck-recordings">
               {% for recording in slide.recordings %}

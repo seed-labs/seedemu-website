@@ -1,0 +1,14 @@
+<div class="clip-controls" data-clip-controls role="group" aria-label="Animation playback">
+  <button type="button" data-clip-toggle title="Play animation" aria-label="Play animation">
+    {% include shared/icon.html name="play" %}{% include shared/icon.html name="pause" %}
+  </button>
+  <button type="button" data-clip-restart title="Restart animation" aria-label="Restart animation">
+    {% include shared/icon.html name="replay" %}
+  </button>
+  <input type="range" data-clip-seek min="0" max="{{ include.duration }}" step="0.1" value="0" aria-label="Animation progress" aria-valuetext="0:00">
+  <span class="clip-time" data-clip-time aria-hidden="true">0:00</span>
+  <button type="button" data-clip-fullscreen title="Full screen" aria-label="Full screen" hidden>
+    <span data-clip-expand>{% include shared/icon.html name="maximize" %}</span>
+    <span data-clip-contract hidden>{% include shared/icon.html name="minimize" %}</span>
+  </button>
+</div>

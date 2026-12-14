@@ -1,7 +1,7 @@
 # SEED Emulators website
 
 An English Jekyll website using the Teal palette, with visitor theme controls hidden.
-The homepage explicitly renders five projects: Internet, Satellite, Blockchain, EmuVista, and Yesterday Once More.
+The homepage shows Internet, Satellite, Blockchain, Yesterday Once More, and Visualization. EmuVista remains available by direct URL.
 
 ## Run locally
 
@@ -88,7 +88,7 @@ Project pages keep copy in page front matter, select a project data folder, and
 render `project-page.html`.
 
 The homepage uses `_includes/single-use/home/` for its hero, projects, and
-sidebar. The three cards are authored explicitly in projects.html, without iterating over projects.
+sidebar. The cards are authored explicitly in projects.html, without iterating over projects.
 Other page-specific includes are grouped under `about-us`.
 The three projects reuse `shared/example-catalog.html` and `shared/example-row.html`,
 but each catalog reads only its own project's examples.yml. Empty categories are hidden.
@@ -191,8 +191,8 @@ The Python importer scans `docs/user-manual/` and its subdirectories in
 No manual file list or repository clone is needed. It uses the system's proxy settings
 or `HTTPS_PROXY` environment variable, without a hardcoded local proxy.
 It generates Markdown pages in `pages/visualization/`, with public URLs under
-`/visualization/`. Visualization is an independent main-navigation entry before
-About us, not a child of Internet Emulator or How to use. The two importers run
+`/visualization/`. The Visualization card on the homepage links to the manual.
+The two importers run
 independently; run both commands when updating both sets of documentation.
 
 For the current upstream manuals, the importer converts relative `.md` links to local

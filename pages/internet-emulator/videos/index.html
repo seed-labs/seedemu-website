@@ -3,20 +3,28 @@ permalink: /internet-emulator/videos/
 layout: default
 title: Videos
 title_zh: 视频
-description: Recorded SEED Internet Emulator demonstrations.
-description_zh: SEED 互联网仿真器实验录像。
+description: Animated SEED Internet Emulator demonstrations.
+description_zh: SEED 互联网仿真器动画演示。
 nav_key: internet
 internet_demo: true
+animation_player: videos
 ---
 <div class="container internet-resource-page">
   {% include internet-demo/resource-header.html %}
-  <section class="internet-media-pair" aria-label="Recorded demonstrations">
+  <section class="internet-media-pair" aria-label="Animated demonstrations">
     {% for item in site.data.internet.demo.videos %}
-      {% assign asset = item.file | prepend: '/assets/demo/internet/' %}
       <figure class="internet-media" id="{{ item.id }}">
         <figcaption>{% include shared/localized.html en=item.title zh=item.title_zh %}</figcaption>
-        <video class="internet-media-screen" controls playsinline preload="none" poster="{{ asset | append: '-poster.jpg' | relative_url }}" src="{{ asset | append: '.mp4' | relative_url }}" aria-label="{{ item.title | escape }}"
-          data-en-label="{{ item.title | escape }}" data-zh-label="{{ item.title_zh | default: item.title | escape }}"></video>
+        <div data-clip="{{ item.id }}">
+          <div data-clip-stage role="img" aria-label="{{ item.title | escape }}" data-en-label="{{ item.title | escape }}" data-zh-label="{{ item.title_zh | escape }}">
+            <canvas width="1280" height="720" aria-hidden="true"></canvas>
+            {% if item.id == 'dns' %}
+              <svg viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true"></svg>
+              <img data-clip-poster src="{{ '/assets/demo/internet/dns-runtime-poster.jpg' | relative_url }}" alt="">
+            {% endif %}
+          </div>
+          {% include shared/clip-controls.html duration=item.duration %}
+        </div>
       </figure>
     {% endfor %}
   </section>

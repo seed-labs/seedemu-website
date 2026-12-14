@@ -2,6 +2,7 @@
 permalink: "/satellite/"
 layout: project
 project: satellite
+animation_player: link-selection
 title: SkySEED
 title_zh: SkySEED
 category: Open-source satellite Internet emulator
@@ -23,13 +24,7 @@ deck_sections:
   - id: models
     title: Same constellation, different links
     lead: When two satellites are in view, should they establish a link? The physical model identifies candidate neighbors. The link model chooses which connections to establish and when to switch. Here the same constellation produces two topologies by changing the selection policy from four neighbors per satellite to three.
-    recordings:
-      - title: Link selection model demonstration
-        title_zh: 连接模型切换示意短片
-        src: /assets/demo/skyseed/link-selection.webm
-        src_en: /assets/demo/skyseed/link-selection-en.webm
-        poster: /assets/demo/skyseed/link-selection-poster.jpg
-        poster_en: /assets/demo/skyseed/link-selection-poster-en.jpg
+    demo: link-selection
     note: The same link plan can support routing protocols running on the nodes, precomputed paths for selected traffic, or a combination of both. A researcher studying failures can use a hook to interrupt satellite-to-ground links in one region and compare application behavior before and during the outage.
   - id: architecture
     nav: Architecture
