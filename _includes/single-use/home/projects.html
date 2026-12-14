@@ -67,6 +67,7 @@
     <article class="portal-project">
       <a class="portal-project-image" href="{{ site.data.yom.card.url | relative_url }}" aria-label="{{ site.data.yom.card.title | escape }}">
         <img src="{{ site.data.yom.card.image | relative_url }}" alt="{{ site.data.yom.card.image_alt | escape }}" data-zh-alt="{{ site.data.yom.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.yom.card.image_alt | escape }}" width="800" height="500">
+        {% include single-use/home/project-motion.html project="yom" %}
       </a>
       <p class="portal-project-category">{% include shared/localized.html zh=site.data.yom.card.category_zh en=site.data.yom.card.category %}</p>
       <h3><a href="{{ site.data.yom.card.url | relative_url }}"><span lang="en">{{ site.data.yom.card.title | escape }}</span></a></h3>
@@ -77,6 +78,7 @@
     <article class="portal-project">
       <a class="portal-project-image" href="{{ visualization.url | relative_url }}" aria-label="{{ visualization.title | escape }}">
         <img src="{{ visualization.image | relative_url }}" alt="{{ visualization.image_alt | escape }}" data-zh-alt="{{ visualization.image_alt_zh | escape }}" data-en-alt="{{ visualization.image_alt | escape }}" width="800" height="500">
+        {% include single-use/home/project-motion.html project="visualization" %}
       </a>
       <p class="portal-project-category">{% include shared/localized.html zh=visualization.category_zh en=visualization.category %}</p>
       <h3><a href="{{ visualization.url | relative_url }}"><span lang="en">{{ visualization.title | escape }}</span></a></h3>

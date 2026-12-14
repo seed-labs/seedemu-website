@@ -74,12 +74,22 @@ layout: null
 .portal-project-motion-internet { color: #eeffe0; --motion-glow: #55ff94; --motion-speed: 1.45s; --motion-step: 250ms; }
 .portal-project-motion-satellite { color: #ecfcff; --motion-glow: #65c8ff; --motion-speed: 1.05s; --motion-step: 475ms; }
 .portal-project-motion-blockchain { color: #fff6cf; --motion-glow: #ffc460; --motion-speed: .8s; --motion-step: 240ms; }
+.portal-project-motion-yom { color: #fff0ff; --motion-glow: #e36aff; --motion-speed: 1.1s; --motion-step: 325ms; }
+.portal-project-motion-visualization { color: #edffff; --motion-glow: #35f6ff; --motion-speed: 1.5s; --motion-step: 310ms; }
 .portal-project-motion path { opacity: 0; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 32 102; filter: drop-shadow(0 0 1.5px var(--motion-glow)) drop-shadow(0 0 4.5px var(--motion-glow)); }
+.portal-project-motion-yom path, .portal-project-motion-visualization path { stroke-width: 5; stroke-dasharray: 18 114; }
+.portal-clock-rewind { display: none; }
+.portal-clock-hand { transform-origin: 412px 216px; fill: #ffe5ff; stroke: #ee9fff; filter: drop-shadow(0 0 4px var(--motion-glow)); }
 .portal-project-motion path:nth-child(2) { --motion-delay: var(--motion-step); }
 .portal-project-motion path:nth-child(3) { --motion-delay: calc(2 * var(--motion-step)); }
 .portal-project-motion path:nth-child(4) { --motion-delay: calc(3 * var(--motion-step)); }
 @media (prefers-reduced-motion: no-preference) {
   .portal-project-image.is-motion-playing .portal-project-motion path { animation: portal-project-signal var(--motion-speed) linear var(--motion-delay, 0ms) both; }
+  .portal-project-image.is-motion-playing .portal-clock-rewind { display: inline; }
+  .portal-project-image.is-motion-playing .portal-clock-hand { animation: portal-clock-rewind 2.1s ease-in-out both; }
+}
+@keyframes portal-clock-rewind {
+  to { transform: rotate(-1turn); }
 }
 @keyframes portal-project-signal {
   0% { opacity: 0; stroke-dashoffset: 32; }

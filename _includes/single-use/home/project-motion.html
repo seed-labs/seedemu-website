@@ -14,5 +14,33 @@
     <path pathLength="100" d="M207 154 L238 139" />
     <path pathLength="100" d="M315 100 L332 91" />
     <path pathLength="100" d="M391 62 L411 49" />
+  {% when 'yom' %}
+    <g transform="scale(.6)">
+      <path pathLength="100" d="M130 379 L180 399 L204 410" />
+      <path pathLength="100" d="M273 433 L326 429 L412 410 L515 426 L566 434" />
+      <path pathLength="100" d="M639 409 L655 396 L694 367" />
+      <path pathLength="100" d="M575 170 C549 28 395 -9 283 81 L248 112" />
+      {% comment %}Match the dial under the original minute hand while it rewinds.{% endcomment %}
+      <defs>
+        <linearGradient id="yom-dial" gradientUnits="userSpaceOnUse" x1="424" y1="205" x2="509" y2="130">
+          <stop stop-color="#39134f" />
+          <stop offset=".1" stop-color="#220935" />
+          <stop offset=".36" stop-color="#230938" />
+          <stop offset=".78" stop-color="#340e4e" />
+          <stop offset="1" stop-color="#4f156c" />
+        </linearGradient>
+      </defs>
+      <g class="portal-clock-rewind">
+        <polygon fill="url(#yom-dial)" points="416,200 505,120 518,135 429,213 426,207 422,203" />
+        <polygon class="portal-clock-hand" points="421,203 507,130 509,132 426,209" />
+      </g>
+    </g>
+  {% when 'visualization' %}
+    <g transform="scale(.6)">
+      <path pathLength="100" d="M189 317 C144 306 108 276 98 243 C84 199 125 141 184 111 Q259 85 309 128" />
+      <path pathLength="100" d="M309 128 Q375 99 445 132 Q517 108 574 195" />
+      <path pathLength="100" d="M598 178 C643 152 702 172 701 218 C700 254 665 293 615 311" />
+      <path pathLength="100" d="M554 293 C476 268 383 312 338 389 Q322 328 353 279" />
+    </g>
   {% endcase %}
 </svg>
