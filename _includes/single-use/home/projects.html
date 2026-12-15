@@ -1,4 +1,4 @@
-{% comment %}Homepage: five projects and an upper-middle promotional tile form a six-cell grid.{% endcomment %}
+{% comment %}Homepage: four projects, a promotion, and Visualization form a six-cell grid.{% endcomment %}
 <section class="portal-projects" aria-labelledby="projects-title">
   <div class="portal-section-heading"><h2 id="projects-title">{% include shared/localized.html zh="仿真项目" en="Our projects" %}</h2><span>{% include shared/localized.html zh="选择一个项目" en="Explore an emulator" %}</span></div>
   <div class="portal-project-grid">
@@ -24,7 +24,7 @@
     <article class="portal-project-promo" aria-labelledby="project-promo-title">
       <p class="portal-eyebrow"><span lang="en">{{ site.title | escape }}</span></p>
       <h3 id="project-promo-title">{% include shared/localized.html zh="从网络到虚拟世界" en="From networks to virtual worlds." %}</h3>
-      <p class="portal-project-promo-description">{% include shared/localized.html zh="用真实网络、服务和 AI 智能体搭建可控的实验，复现场景并观察结果。" en="Build controlled experiments with real networks, services, and AI agents. Reproduce scenarios, observe behavior, and explore new ideas." %}</p>
+      <p class="portal-project-promo-description">{% include shared/localized.html zh="用真实网络和服务搭建可控的实验，复现场景并观察结果。" en="Build controlled experiments with real networks and services. Reproduce scenarios, observe behavior, and explore new ideas." %}</p>
       <span class="portal-project-promo-note">{% include shared/localized.html zh="开放源码，支持探索。" en="Open source. Open possibilities." %}</span>
     </article>
     {% comment %}Satellite project card.{% endcomment %}
@@ -63,25 +63,27 @@
       <p class="portal-project-description">{% include shared/localized.html zh=site.data.blockchain.card.description_zh en=site.data.blockchain.card.description %}</p>
       <a class="portal-project-more" href="{{ site.data.blockchain.card.url | relative_url }}">{% include shared/localized.html zh="了解项目" en="Explore project" %} {% include shared/icon.html name="arrow" %}</a>
     </article>
-    {% comment %}EmuVista project card.{% endcomment %}
-    <article class="portal-project">
-      <a class="portal-project-image" href="{{ site.data.emuvista.card.url | relative_url }}" aria-label="{{ site.data.emuvista.card.title | escape }}">
-        <img src="{{ site.data.emuvista.card.image | relative_url }}" alt="{{ site.data.emuvista.card.image_alt | escape }}" data-zh-alt="{{ site.data.emuvista.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.emuvista.card.image_alt | escape }}" width="800" height="500">
-      </a>
-      <p class="portal-project-category">{% include shared/localized.html zh=site.data.emuvista.card.category_zh en=site.data.emuvista.card.category %}</p>
-      <h3><a href="{{ site.data.emuvista.card.url | relative_url }}"><span lang="en">{{ site.data.emuvista.card.title | escape }}</span></a></h3>
-      <p class="portal-project-description">{% include shared/localized.html zh=site.data.emuvista.card.description_zh en=site.data.emuvista.card.description %}</p>
-      <a class="portal-project-more" href="{{ site.data.emuvista.card.url | relative_url }}">{% include shared/localized.html zh="了解项目" en="Explore project" %} {% include shared/icon.html name="arrow" %}</a>
-    </article>
     {% comment %}Yesterday Once More project card.{% endcomment %}
     <article class="portal-project">
       <a class="portal-project-image" href="{{ site.data.yom.card.url | relative_url }}" aria-label="{{ site.data.yom.card.title | escape }}">
-        <img src="{{ site.data.yom.card.image | relative_url }}" alt="{{ site.data.yom.card.image_alt | escape }}" data-zh-alt="{{ site.data.yom.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.yom.card.image_alt | escape }}" width="800" height="450">
+        <img src="{{ site.data.yom.card.image | relative_url }}" alt="{{ site.data.yom.card.image_alt | escape }}" data-zh-alt="{{ site.data.yom.card.image_alt_zh | escape }}" data-en-alt="{{ site.data.yom.card.image_alt | escape }}" width="800" height="500">
+        {% include single-use/home/project-motion.html project="yom" %}
       </a>
       <p class="portal-project-category">{% include shared/localized.html zh=site.data.yom.card.category_zh en=site.data.yom.card.category %}</p>
       <h3><a href="{{ site.data.yom.card.url | relative_url }}"><span lang="en">{{ site.data.yom.card.title | escape }}</span></a></h3>
       <p class="portal-project-description">{% include shared/localized.html zh=site.data.yom.card.description_zh en=site.data.yom.card.description %}</p>
       <a class="portal-project-more" href="{{ site.data.yom.card.url | relative_url }}">{% include shared/localized.html zh="了解项目" en="Explore project" %} {% include shared/icon.html name="arrow" %}</a>
+    </article>
+    {% assign visualization = site.data.visualization.card %}
+    <article class="portal-project">
+      <a class="portal-project-image" href="{{ visualization.url | relative_url }}" aria-label="{{ visualization.title | escape }}">
+        <img src="{{ visualization.image | relative_url }}" alt="{{ visualization.image_alt | escape }}" data-zh-alt="{{ visualization.image_alt_zh | escape }}" data-en-alt="{{ visualization.image_alt | escape }}" width="800" height="500">
+        {% include single-use/home/project-motion.html project="visualization" %}
+      </a>
+      <p class="portal-project-category">{% include shared/localized.html zh=visualization.category_zh en=visualization.category %}</p>
+      <h3><a href="{{ visualization.url | relative_url }}"><span lang="en">{{ visualization.title | escape }}</span></a></h3>
+      <p class="portal-project-description">{% include shared/localized.html zh=visualization.description_zh en=visualization.description %}</p>
+      <a class="portal-project-more" href="{{ visualization.url | relative_url }}">{% include shared/localized.html zh="查看使用指南" en="View user manual" %} {% include shared/icon.html name="arrow" %}</a>
     </article>
   </div>
 </section>

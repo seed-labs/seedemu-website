@@ -23,6 +23,12 @@
       link.setAttribute('href', url);
       link.querySelector('img').src = url;
     });
+    document.querySelectorAll('video[data-zh-video]').forEach(video => {
+      const url = language === 'en' ? video.dataset.enVideo : video.dataset.zhVideo;
+      const poster = language === 'en' ? video.dataset.enPoster : video.dataset.zhPoster;
+      if (video.getAttribute('poster') !== poster) video.poster = poster;
+      if (video.getAttribute('src') !== url) video.src = url;
+    });
     document.dispatchEvent(new Event('site-language-change'));
   }
 

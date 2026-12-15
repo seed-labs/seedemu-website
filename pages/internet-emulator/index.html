@@ -7,7 +7,9 @@ category: Internet infrastructure
 description: Build and run an Internet with real routing software and applications.
   SEED is an open-source platform for controlled, repeatable networking and security
   experiments on general-purpose hardware.
-resource_groups: presentation,how-to-use,example,paper,case-studies,screenshots
+resource_groups: presentation,example,paper,case-studies,videos,experimental-data
+internet_demo: true
+animation_player: architecture
 deck_image: "/assets/images/internet/internet-topology-green-small.webp"
 deck_sections:
   - id: architecture
@@ -20,55 +22,43 @@ deck_sections:
       - title: Infrastructure
         text: Define autonomous systems, Internet exchange points, routers, hosts, and links.
       - title: Routing
-        text: Configure BGP and OSPF alongside policies such as route filtering, MPLS, and Anycast.
+        text: Configure BGP, OSPF, MPLS, and SCION. Choose BIRD or FRRouting (FRR) as the routing backend.
       - title: Services
         text: Reuse existing topologies and routing to deploy DNS, PKI, CDNs, and your own software.
-    figure:
-      src: /assets/images/internet/layered-architecture.png
-      width: 890
-      height: 493
-      alt: Diagram showing SEED layers, rendering, compilation, execution, and interaction
-      caption: From reusable Python components to a running and observable network.
+    demo: architecture
   - id: research
-    nav: Research
-    title: Repeatable network experiments
-    lead: Use controlled networks to compare behavior under normal and abnormal conditions.
-      Terminals, packet captures, logs, and InternetMap connect what the application
-      experiences to what the network is doing.
+    nav: Universities
+    title: How universities use SEED
+    lead: Four areas for teaching and research with repeatable experiments on real protocols and applications.
+    demo: university
+  - id: enterprise
+    nav: Enterprise
+    title: Enterprise applications
+    lead: Use a simulated organization to evaluate defenses and incident response without touching production.
     points:
-      - title: Security education
-        text: Study historical routing and malware incidents in isolated experiments and evaluate defenses and recovery.
-      - title: Protocol and service research
-        text: Reuse the same topology to compare routing policies, DNS and digital trust services, or systems such as SCION, Tor, and IPFS.
+      - title: Mirage enterprise honeypot
+        text: A research prototype recreates business services in an isolated environment to study how defensive decoys influence AI agent behavior.
+      - title: What researchers measure
+        text: Observe interactions, time spent, and model-token usage to evaluate the effectiveness of a decoy.
+    demo: enterprise
   - id: scale
     nav: Scale
     title: Internet-scale topologies
-    lead: SEED can turn public CAIDA observations into runnable topologies. A reported
-      single-server experiment used multiple virtual machines and Kubernetes to
-      run 10,000 router nodes.
+    lead: SEED turns public CAIDA observations into runnable topologies. The team reports an emulated topology with 25,000 router nodes.
     figure:
       src: /assets/images/internet/internetmap-topology.png
       src_en: /assets/images/internet/internetmap-topology-en.png
       width: 1870
       height: 720
       alt: Three-dimensional globe and two-dimensional view of a large Internet topology
-      caption: InternetMap shows geographic node distribution, paths, and events across the emulated network.
     metrics:
-      - { value: "10,000", label: Router nodes }
-      - { value: "1,651", label: Autonomous systems }
-      - { value: "772", label: Internet exchange points }
-      - { value: "9,343", label: Networks }
-      - { value: "161,201", label: Peering relationships }
-    table:
-      caption: Single-server multi-VM and Kubernetes benchmark
-      columns: [Measurement, Result]
-      rows:
-        - [Image transfer and container and network startup, "3,508 s"]
-        - [Control-plane convergence, 154 s]
-        - [Data-plane convergence, 183 s]
-        - [Recovery after three Tier-1 router failures, 59 s]
-        - [Mean data-plane latency, 382 ms]
-        - [Mean data-plane bandwidth, "8,648 Mbps"]
-        - [Memory usage including VMs, 425 GB]
-      note: Of the 425 GB total, 144 GB was overhead for the 24-VM cluster and about 281 GB was used by the emulated network.
+      - { value: "25,000", label: Router nodes }
+      - { value: "3,278", label: Transit ASes }
+      - { value: "24,757", label: Networks }
+      - { value: "217,887", label: Peering relationships }
+  - id: adoption
+    nav: Global Use
+    title: Global use cases
+    lead: Universities using SEED in research and education, as reported in the project presentation.
+    demo: adoption
 ---

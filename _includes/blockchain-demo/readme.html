@@ -1,0 +1,16 @@
+{% capture chain_readme %}{% include {{ include.file }} %}{% endcapture %}
+{% assign chain_readme = chain_readme | remove: '[中文](README.zh-CN.md) | English' | remove: '中文 | [English](README.md)' %}
+{% assign readme_id = '# ChainSeed {#chainseed-' | append: include.language | append: '}' %}
+{% assign chain_readme = chain_readme | replace_first: '# ChainSeed', readme_id %}
+{% assign example_link = '/blockchain/examples/' | relative_url | prepend: '(' | append: ')' %}
+{% assign case_link = '/blockchain/case-studies/' | relative_url | prepend: '(' | append: ')' %}
+{% assign chain_readme = chain_readme | replace: '(examples/README.md)', example_link | replace: '(case_studies/README.md)', case_link %}
+{% assign readme_paths = 'README.md,README.zh-CN.md,examples/ethereum/E01_ethereum_pos/README.md,examples/ethereum/E02_eth_explorer/README.md,docs/compatibility.md,docs/user_manual/blockchain/lookingglass.md,docs/user_manual/blockchain/README.md,docs/user_manual/blockchain/server_configuration.md,tools/ethereum/transaction_generator/README.md,LICENSE.txt' | split: ',' %}
+{% for path in readme_paths %}
+  {% assign old_link = path | prepend: '(' | append: ')' %}
+  {% assign new_link = readme_base | append: path | prepend: '(' | append: ')' %}
+  {% assign chain_readme = chain_readme | replace: old_link, new_link %}
+{% endfor %}
+<div class="lesson-prose readme-prose" data-language-block="{{ include.language }}" lang="{% if include.language == 'zh' %}zh-CN{% else %}en{% endif %}">
+  {{ chain_readme | markdownify }}
+</div>

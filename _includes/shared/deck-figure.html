@@ -1,0 +1,8 @@
+{% assign deck_figure_url = include.figure.src_en | default: include.figure.src | relative_url %}
+<figure class="deck-figure{% if include.figure.portrait %} deck-figure-portrait{% endif %}">
+  <a href="{{ deck_figure_url }}"{% if include.figure.src_en %} data-zh-image="{{ include.figure.src | relative_url }}" data-en-image="{{ deck_figure_url }}"{% endif %}>
+    <img src="{{ deck_figure_url }}" alt="{{ include.figure.alt | escape }}"
+      data-zh-alt="{{ include.figure_zh.alt | default: include.figure.alt | escape }}" data-en-alt="{{ include.figure.alt | escape }}"
+      width="{{ include.figure.width }}" height="{{ include.figure.height }}" loading="lazy" decoding="async">
+  </a>
+</figure>

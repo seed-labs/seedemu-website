@@ -1,19 +1,52 @@
 ---
 permalink: /blockchain/case-studies/
 layout: default
-title: Case Studies
-title_zh: 研究案例
-description_zh: 区块链仿真器在科研、教学与可重复实验中的应用。
+title: ChainSEED Case Studies
+title_zh: ChainSEED 研究案例
 parent_project: blockchain
 nav_key: blockchain
-description: Applications of the Blockchain Emulator in research and reproducible experiments.
 items:
-- type: ETH
-  title: Building a controlled Ethereum testbed
-  description: The HotNets 2022 paper demonstrates a 100-node Ethereum environment
-    with bootnodes and Proof-of-Authority sealers. This illustrates how the emulator
-    builds blockchain infrastructure on a configurable network.
-  url: https://seedsecuritylabs.org/emulator/hotnets_2022.pdf#page=6
+  - type: CS1
+    title: KnockBlock
+    description: Measures the effect of routing disruptions on Ethereum proposer slots and network recovery.
+    description_zh: 评估路由中断对 Ethereum 区块提议时隙和网络恢复的影响。
+  - type: CS2
+    title: Blockchain Amplification
+    description: Evaluates how Ethereum clients handle invalid transactions and how that affects network traffic.
+    description_zh: 评估 Ethereum 客户端处理无效交易的行为及其对网络流量的影响。
+  - type: CS3
+    title: TopoShot
+    description: Benchmarks topology discovery against a known peer graph using precision and recall.
+    description_zh: 在已知对等连接的网络中，以精确率和召回率评测拓扑发现方法。
+  - type: CS4
+    title: Eth2.0-NA
+    description: Compares beacon-node peer settings, network traffic, and the spread of chain head updates.
+    description_zh: 对比不同信标节点对等连接配置下的网络流量与链头更新传播。
+    url: https://github.com/seed-labs/chain-seed/blob/main/case_studies/CS4_eth20_na/README.md
 ---
-{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
-{% include shared/resource-page.html %}
+{% assign upstream = site.data.blockchain.upstream %}
+<div class="container">
+  {% include blockchain-demo/breadcrumb.html %}
+  <section class="emulator-intro">
+    <h1>{% include shared/localized.html zh=page.title_zh en=page.title %}</h1>
+    <p class="emulator-description">
+      <a href="{{ upstream.repository }}/tree/{{ upstream.branch }}/case_studies">{% include shared/localized.html zh="在 GitHub 查看案例目录" en="View case studies on GitHub" %} {% include shared/icon.html name="external" %}</a>
+      <span aria-hidden="true"> | </span>
+      <a href="{{ '/blockchain/papers/' | relative_url }}">ChainSEED {% include shared/localized.html zh="论文" en="paper" %}</a>
+    </p>
+  </section>
+  <section class="emulator-section">
+    <ul class="emulator-resource-list">
+      {% for study in page.items %}
+        <li class="emulator-resource">
+          <span class="emulator-resource-type">{{ study.type }}</span>
+          <div>
+            <h3>{{ study.title | escape }}</h3>
+            <p>{% include shared/localized.html zh=study.description_zh en=study.description %}</p>
+          </div>
+          {% if study.url %}<a href="{{ study.url }}">README {% include shared/icon.html name="external" %}</a>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>

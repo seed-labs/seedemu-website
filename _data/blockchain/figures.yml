@@ -1,0 +1,37 @@
+- group: monitoring
+  image: /assets/images/blockchain/paper/eth-explorer.webp
+  width: 1520
+  height: 892
+  title: "Chain-level visualization: EthExplorer"
+  title_zh: "链级可视化：EthExplorer"
+  description: EthExplorer displays epochs, slots, and recently produced Ethereum blocks.
+  description_zh: EthExplorer 展示 Ethereum 的 epoch、slot 和近期区块。
+- group: monitoring
+  image: /assets/images/blockchain/paper/ethereum-lookingglass.webp
+  width: 1520
+  height: 724
+  title: "Node-level visualization: Ethereum Lookingglass"
+  title_zh: "节点级可视化：Ethereum Lookingglass"
+  description: Ethereum Lookingglass displays beacon peer connections and the selected node's metrics.
+  description_zh: Ethereum Lookingglass 展示信标节点之间的连接和所选节点的运行指标。
+- group: integration
+  image: /assets/images/blockchain/paper/metamask.webp
+  width: 968
+  height: 1056
+  title: MetaMask
+  description: A wallet transfer through MetaMask on an emulated Ethereum chain.
+  description_zh: 使用 MetaMask 在仿真 Ethereum 链上转账。
+- group: integration
+  image: /assets/images/blockchain/paper/remix.webp
+  width: 1520
+  height: 712
+  title: Remix
+  description: Interacting with a deployed smart contract through Remix and MetaMask.
+  description_zh: 使用 Remix 和 MetaMask 与已部署的智能合约交互。
+- group: appendix
+  image: /assets/images/blockchain/paper/hardhat.webp
+  width: 1520
+  height: 680
+  title: Hardhat
+  description: Hardhat contract interaction and its on-chain records in EthExplorer.
+  description_zh: Hardhat 合约交互及其在 EthExplorer 中的链上记录。

@@ -1,0 +1,82 @@
+[data-clip-stage] {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+[data-clip-stage] :is(canvas, svg, img) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+[data-clip-stage] img { pointer-events: none; }
+[data-clip-stage] img[hidden] { display: none; }
+.clip-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 4px 8px;
+  border: 1px solid #49676a;
+  border-radius: 6px;
+  background: #183336;
+  color: white;
+}
+.clip-controls button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.clip-controls button[hidden] { display: none; }
+.clip-controls button:hover,
+.clip-controls button:focus-visible { background: #285255; }
+.clip-controls button:focus-visible,
+.clip-controls input:focus-visible { outline: 2px solid #abdfd4; outline-offset: 1px; }
+.clip-controls .icon { display: block; width: 18px; height: 18px; }
+.clip-controls input {
+  flex: 1;
+  width: 100%;
+  min-width: 40px;
+  height: 30px;
+  margin: 0 2px;
+  accent-color: #abdfd4;
+  cursor: pointer;
+}
+.clip-time {
+  flex: none;
+  min-width: 65px;
+  text-align: right;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 360px) {
+  .clip-controls { padding-inline: 4px; gap: 2px; }
+  .clip-controls button { width: 32px; }
+  .clip-controls input { min-width: 0; }
+}
+:is([data-architecture-player], [data-clip]):fullscreen {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  overflow: auto;
+  margin: 0;
+  padding: 16px;
+  background: var(--bg);
+}
+:is([data-architecture-player], [data-clip]):fullscreen > * { width: min(100%, 1460px); }
+:is([data-architecture-player], [data-clip]):fullscreen::backdrop { background: var(--bg); }
+[data-clip-toggle][data-playing="true"] .icon:first-child,
+[data-clip-toggle]:not([data-playing="true"]) .icon:last-child { display: none; }
+[data-clip]:fullscreen > * { width: min(100%, (100dvh - 94px) * 16 / 9); }

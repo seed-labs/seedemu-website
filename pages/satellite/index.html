@@ -2,47 +2,53 @@
 permalink: "/satellite/"
 layout: project
 project: satellite
+animation_player: link-selection
 title: SkySEED
-category: Satellite networks
-description: An open-source satellite Internet emulator for testing network designs,
-  protocols, and applications across dynamic satellite and ground networks.
+title_zh: SkySEED
+category: Open-source satellite Internet emulator
+description: SkySEED connects moving satellite constellations to a terrestrial Internet built with SEED. Researchers can design the constellation, choose how satellites connect and route traffic, and run real protocols and applications as the network changes.
+repository_url: https://github.com/seed-labs/skyseed
+deck_repository_action: true
 resource_groups: presentation,how-to-use,example,paper,case-studies,screenshots
 deck_sections:
+  - id: design
+    nav: Design
+    title: Design your own constellation and ground network
+    lead: Each orbital shell has its own altitude, inclination, number of planes and satellites per plane. Combine shells into a constellation and connect its ground stations to terrestrial autonomous systems built with SEED. A single connection from a user terminal to a service can then traverse satellites, ground routers and an application host.
+    figure:
+      src: /assets/images/satellite/satellite-network-globe.webp
+      side_by_side: true
+      width: 913
+      height: 521
+      alt: Two globe views showing satellite positions and network links
+  - id: models
+    title: Same constellation, different links
+    lead: When two satellites are in view, should they establish a link? The physical model identifies candidate neighbors. The link model chooses which connections to establish and when to switch. Here the same constellation produces two topologies by changing the selection policy from four neighbors per satellite to three.
+    demo: link-selection
+    note: The same link plan can support routing protocols running on the nodes, precomputed paths for selected traffic, or a combination of both. A researcher studying failures can use a hook to interrupt satellite-to-ground links in one region and compare application behavior before and during the outage.
   - id: architecture
     nav: Architecture
-    title: Separate the plan from the running network
-    lead: SkySEED uses SEED to build a network of satellites, ground stations, and
-      terrestrial hosts. Python scenarios combine replaceable models for satellite
-      positions, link conditions, and routing decisions.
-    points:
-      - title: Plan
-        text: Calculate network changes ahead of time. Save and reuse plans to compare scenarios under consistent conditions.
-      - title: Execute
-        text: Apply the plan to the container network by updating connectivity, link properties, and forwarding rules as protocols and applications exchange real packets.
+    title: From experiment design to real packets
+    steps:
+      - { title: Define the scene, text: "Describe the constellation, orbits and ground stations in a Scene." }
+      - { title: Build the network, text: "Assemble nodes, terrestrial networks, protocol software and applications with SEED." }
+      - { title: Plan the changes, text: The planner uses orbital motion and the selected models to generate link plans and optional route plans. The compiler maps those changes to deployed nodes and interfaces. }
+      - { title: Run and observe, text: The runner applies changes on the experiment clock and records when they take effect. Replaying a saved plan lets different protocols or applications experience the same scheduled link changes. }
     figure:
-      src: /assets/images/satellite/planning-architecture.png
+      src: /assets/images/satellite/planning-architecture-zh.webp
       src_en: /assets/images/satellite/planning-architecture-en.webp
       width: 1845
       height: 2048
       portrait: true
-      alt: SkySEED architecture for environment construction, layered planning, and execution
-      caption: The planner and runner coordinate changes with the container network.
-  - id: experiments
-    nav: Experiments
-    title: Observe a network in motion
-    lead: Track constellation geometry, connectivity, routes, and runtime records
-      together to see how changes in the network affect running applications.
-    points:
-      - title: Protocol and application tests
-        text: Compare link and routing strategies, and measure how satellite handovers affect service continuity.
-      - title: Fault and recovery studies
-        text: Introduce controlled interference or link outages and observe how the network and services recover.
-      - title: Constellation-scale deployments
-        text: The team has run experiments with thousands of satellites. Scenarios can be adapted to different constellations and networking strategies.
-    figure:
-      src: /assets/images/satellite/constellation-visualization.png
-      width: 913
-      height: 521
-      alt: Two views of a satellite constellation and its network links around Earth
-      caption: SkySEED visualization of an orbital constellation and its connections.
+      summary: View the architecture diagram
+      alt: "SEED, layered planning and timed execution"
+  - id: observation
+    nav: Live experiment
+    title: SkySEED in operation
+    lead: In a six-shell experiment with 14,148 satellites and 205 ground stations, a user terminal in Hangzhou exchanges packets with a ground station in Akita, Japan.
+    recordings:
+      - title: Recorded experiment showing the packet path and serving satellite change
+        title_zh: 实机录像，展示报文路径变化与终端换星
+        src: /assets/demo/skyseed/field-run.webm
+        poster: /assets/demo/skyseed/field-run-poster.jpg
 ---

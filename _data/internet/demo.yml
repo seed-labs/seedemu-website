@@ -1,0 +1,82 @@
+applications:
+  - id: security
+    icon: fa-shield
+    title: Security education
+    title_zh: 安全教学
+    topics: BGP hijacking, Morris worm, Mirai
+    topics_zh: BGP 劫持、Morris 蠕虫、Mirai
+    description: Use historical incidents to teach how to observe network behavior and evaluate containment and recovery in isolated labs.
+    description_zh: 在隔离实验中观察历史安全事件的网络行为，评估防护和恢复效果。
+    example_title: Visualizing worm propagation
+    example_title_zh: 蠕虫传播的可视化
+    example_url: /assets/papers/hotnets_2022.pdf#page=6
+  - id: architecture
+    icon: fa-sitemap
+    title: Internet architecture and network systems
+    title_zh: 互联网架构与网络系统
+    topics: Internet architecture, routing protocols, programmable networks
+    topics_zh: 互联网架构、路由协议、可编程网络
+    description: Compare routing designs and network services on a shared topology, keeping the rest of the experiment fixed.
+    description_zh: 在同一拓扑下比较路由设计和网络服务，控制实验的其他变量。
+    example_title: SCION network
+    example_title_zh: SCION 网络示例
+    example_url: /examples/s01-scion/
+  - id: measurement
+    icon: fa-bar-chart
+    title: Network measurement and analysis
+    title_zh: 网络测量与分析
+    topics: Internet measurement, traffic anomalies, fault diagnosis
+    topics_zh: 互联网测量、流量异常检测、故障诊断
+    description: Produce repeatable traffic and collect measurements to compare normal operation with controlled changes.
+    description_zh: 生成可重复的流量并采集测量数据，对比正常运行与受控变化。
+    example_title: Traffic generator
+    example_title_zh: 流量生成器
+    example_url: /examples/b28-traffic-generator/
+  - id: application-layer
+    icon: fa-cubes
+    title: Application-layer networks
+    title_zh: 应用层网络
+    topics: Consensus protocols, content delivery networks
+    topics_zh: 共识协议、内容分发网络
+    description: Study how application-layer systems respond to changes in routing and network conditions.
+    description_zh: 研究应用层系统如何响应路由变化和不同网络条件。
+    example_title: Content delivery network
+    example_title_zh: 内容分发网络示例
+    example_url: /examples/b30-cdn/
+
+institutions:
+  - title: Research
+    title_zh: 高校科研应用
+    names:
+      - [ETH Zurich, Switzerland]
+      - [Zhejiang University, China]
+      - [Teesside University, United Kingdom]
+      - [Otto von Guericke University Magdeburg, Germany]
+      - [Beijing University of Posts and Telecommunications, China]
+      - [Aston University, United Kingdom]
+      - [Achievers University, Nigeria]
+      - [University of Virginia, United States]
+      - [Temple University, United States]
+  - title: Education
+    title_zh: 高校教育应用
+    names:
+      - [University of Colorado Colorado Springs, United States]
+      - [Belmont University, United States]
+      - [University of Memphis, United States]
+      - [University of Padua, Italy]
+      - ["Faculty of Engineering, University of Porto", Portugal]
+      - [Heriot-Watt University, United Kingdom]
+
+chapters:
+  - { number: "01", title: Project background, title_zh: 项目背景 }
+  - { number: "02", title: Layered architecture, title_zh: 设计理念 }
+  - { number: "03", title: Large-scale emulation, title_zh: 大规模仿真 }
+  - { number: "04", title: Multi-host emulation, title_zh: 多机仿真 }
+  - { number: "06", title: Research cases, title_zh: 科研案例 }
+  - { number: "07", title: Enterprise applications, title_zh: 企业应用 }
+  - { number: "08", title: Yesterday Once More, title_zh: Yesterday Once More }
+  - { number: "09", title: Global use, title_zh: 全球使用案例 }
+
+videos:
+  - { id: dns, duration: 10, title: From a node to a DNS service, title_zh: 从单节点切换到 DNS 服务 }
+  - { id: kubernetes, duration: 4, title: Kubernetes deployment, title_zh: Kubernetes 部署演示 }

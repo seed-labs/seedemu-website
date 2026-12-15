@@ -18,7 +18,7 @@
       {% assign group_title_zh = '项目示例' %}
       {% assign group_icon = 'fa-code' %}
     {% elsif group_key == 'paper' %}
-      {% assign group_url = '/papers/' %}
+      {% assign group_url = page.paper_url | default: '/papers/' %}
       {% assign group_title = 'Papers' %}
       {% assign group_title_zh = '论文' %}
       {% assign group_icon = 'fa-file-text-o' %}
@@ -32,6 +32,16 @@
       {% assign group_title = 'Case Studies' %}
       {% assign group_title_zh = '研究案例' %}
       {% assign group_icon = 'fa-briefcase' %}
+    {% elsif group_key == 'videos' %}
+      {% assign group_url = page.url | append: 'videos/' %}
+      {% assign group_title = 'Videos' %}
+      {% assign group_title_zh = '视频' %}
+      {% assign group_icon = 'fa-film' %}
+    {% elsif group_key == 'experimental-data' %}
+      {% assign group_url = page.url | append: 'experimental-data/' %}
+      {% assign group_title = 'Experimental data' %}
+      {% assign group_title_zh = '实验数据' %}
+      {% assign group_icon = 'fa-table' %}
     {% else %}
       {% assign group_url = page.url | append: group_key | append: '/' %}
       {% assign group_title = 'Screenshots' %}

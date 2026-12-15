@@ -1,0 +1,13 @@
+{% assign chain_figures = site.data.blockchain.figures | where: "group", include.group %}
+<div class="chain-figures">
+  {% for figure in chain_figures %}
+    <figure class="chain-figure">
+      <figcaption>{% include shared/localized.html zh=figure.title_zh en=figure.title %}</figcaption>
+      <a href="{{ figure.image | relative_url }}">
+        <img src="{{ figure.image | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}"
+          alt="{{ figure.description | escape }}" data-en-alt="{{ figure.description | escape }}" data-zh-alt="{{ figure.description_zh | escape }}"
+          loading="lazy" decoding="async">
+      </a>
+    </figure>
+  {% endfor %}
+</div>

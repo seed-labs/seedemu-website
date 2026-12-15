@@ -4,65 +4,49 @@ layout: project
 project: blockchain
 title: ChainSEED
 category: Blockchain systems
-description: Run real Ethereum, Monero, and Solana clients on a programmable Internet.
-  ChainSEED is an open-source platform for reproducible blockchain performance and
-  security research.
+description: An open-source platform that runs Ethereum, Monero, Solana blockchains on a programmable internet based on real software for reproducible blockchain performance and security research.
+blockchain_demo: true
+paper_url: /blockchain/papers/
 resource_groups: presentation,how-to-use,example,paper,case-studies,screenshots
 deck_sections:
   - id: architecture
     nav: Architecture
-    title: Real clients on a shared SEED network
-    lead: Blockchain services are defined separately from the underlying Internet
-      topology. Virtual-node bindings place clients at selected network locations
-      so the same blockchain configuration can run on different topologies.
+    title: Define blockchain service and network separately
+    lead: Blockchain services are defined separately from the underlying network topology.
+    points_after_figure: true
     points:
       - title: Network infrastructure
         text: SEED provides autonomous systems, hosts, routers, and real network protocols.
       - title: Blockchain services
-        text: Configure Ethereum, Monero, and Solana clients and study proof-of-stake or proof-of-work systems.
+        text: Virtual node bindings place real blockchain clients, with their detailed configurations, at selected network locations so users can run different blockchains on different network topologies.
     figure:
       src: /assets/images/blockchain/client-architecture.png
       width: 1890
       height: 716
       wide: true
       alt: Blockchain clients attached to a shared SEED network with deployment, monitoring, and application interfaces
-      caption: Virtual-node bindings connect blockchain services to the underlying SEED topology.
   - id: tooling
     nav: Tooling
-    title: Configure, run, and observe
-    lead: The Python interface configures genesis state, account balances, validators,
-      peer connections, and client software. Ethereum execution, consensus, and
-      validator clients can be managed separately.
-    points:
-      - title: Transactions and contracts
-        text: Generate workloads modeled on Ethereum mainnet transaction mixes and work with MetaMask, Remix, and Hardhat.
-      - title: Chain and node monitoring
-        text: Use EthExplorer to inspect blocks, transactions, and validators. Ethereum Lookingglass reports peer connections, resource usage, and node health.
+    title: Customizable and observable
+    demo: tools
   - id: scale
     nav: Scale
-    title: Large-scale client deployments
-    lead: In a reported Ethereum experiment, one server with approximately 1 TiB
-      of RAM and 384 logical CPU cores sustained consensus at around 20
-      transactions per second.
+    title: Large-scale deployments
+    lead: Deployed on one server with approximately 1 TiB of RAM and 384 logical CPU cores, the Ethereum experiment sustained around 20 transactions per second.
+    demo: scale
     figure:
       src: /assets/images/blockchain/client-resources.png
       width: 1164
       height: 568
       alt: Memory and logical CPU usage over time for 100 to 400 Ethereum client pairs
-      caption: Container memory and CPU usage as the number of Ethereum client pairs increases.
-    metrics:
-      - { value: "400 + 400", label: Ethereum consensus and execution nodes }
-      - { value: "60,000", label: Ethereum validator identities }
-      - { value: "1,200", label: Monero nodes with up to 200 active miners }
-      - { value: "200", label: Solana nodes sustaining block finalization }
   - id: research
     nav: Research
-    title: Study the network beneath the chain
-    lead: Compare how topology, routing, client configuration, and transaction
-      workloads affect consensus and propagation in a controlled network.
+    title: Application in blockchain researches
     points:
-      - title: Network and security studies
-        text: Published experiments examine routing disruptions, transaction amplification, and peer isolation.
-      - title: Topology and propagation
-        text: Evaluate TopoShot against known peer connections and compare traffic and block propagation across configurations.
+      - title: Security studies
+        text: Investigate routing changes, software vulnerabilities, and attacks in blockchain systems.
+      - title: Benchmarking topology discovery
+        text: Benchmark different blockchain-network topology measurement methods.
+      - title: Network protocol configuration
+        text: Examine effects under different network protocol configurations.
 ---

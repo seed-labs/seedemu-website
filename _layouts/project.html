@@ -6,7 +6,7 @@
 {% assign page_description = page.description | default: page.description_zh %}
 {% assign deck_zh = project_data.deck_zh %}
 {% if deck_zh %}
-  {% assign page_title_zh = project_data.card.title_zh | default: page.title %}
+  {% assign page_title_zh = page.title_zh | default: project_data.card.title_zh | default: page.title %}
 {% endif %}
 {% assign active_theme = site.data.shared.themes | where: 'id', site.portal_theme | first | default: site.data.shared.themes.first %}
 <!doctype html>
@@ -16,6 +16,8 @@
     {% if page.deck_sections %}
     <link rel="stylesheet" href="{{ '/css/project-deck.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {% endif %}
+    {% if page.emuvista_demo %}<link rel="stylesheet" href="{{ '/css/emuvista-demo.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
+    {% if page.blockchain_demo %}<link rel="stylesheet" href="{{ '/css/blockchain-demo.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
   </head>
   <body class="is-portal">
     <a class="skip-link" href="#main">{% include shared/localized.html zh="跳到正文" en="Skip to content" %}</a>

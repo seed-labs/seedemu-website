@@ -1,6 +1,6 @@
 ---
 permalink: /blockchain/examples/
-layout: examples
+layout: default
 title: ChainSEED examples
 title_zh: ChainSEED区块链仿真示例
 description_zh: 浏览区块链网络与应用的实操仿真示例。
@@ -8,5 +8,23 @@ parent_project: blockchain
 nav_key: blockchain
 description: Hands-on examples for emulated blockchains and blockchain applications.
 ---
-{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
-{% include shared/example-catalog.html %}
+{% assign upstream = site.data.blockchain.upstream %}
+{% assign readme_base = upstream.repository | append: '/blob/' | append: upstream.branch | append: '/examples/' %}
+<div class="container">
+  {% include blockchain-demo/breadcrumb.html %}
+  <section class="emulator-intro">
+    <h1>{% include shared/localized.html zh=page.title_zh en=page.title %}</h1>
+    <p class="emulator-description">{% include shared/localized.html zh=page.description_zh en=page.description %}</p>
+  </section>
+  <div class="emulator-section">
+    <ul class="emulator-resource-list">
+      {% for group in upstream.example_groups %}
+        {% assign readme_url = readme_base | append: group.directory | append: '/README.md' %}
+        <li class="emulator-resource emulator-project-resource" id="chain-{{ group.directory }}">
+          <strong>{{ group.title | escape }}</strong>
+          <a href="{{ readme_url }}" aria-label="{{ group.title | escape }} README">README {% include shared/icon.html name="external" %}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

@@ -1,12 +1,25 @@
 ---
 permalink: /internet-emulator/presentation/
 layout: default
-title: Presentation
+title: Presentations
 title_zh: 演示材料
+description: Original SEED Internet Emulator presentation chapters.
+description_zh: SEED 互联网仿真器原版分章节演示。
 parent_project: internet
 nav_key: internet
-items: []
+internet_demo: true
 ---
-{% comment %}Add presentation entries to items above: type, title, description, and url.{% endcomment %}
-{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
-{% include shared/resource-page.html %}
+<div class="container internet-resource-page">
+  {% include internet-demo/resource-header.html %}
+  <section class="internet-presentation" aria-label="Presentation chapters">
+    <iframe name="seed-demo-chapter" class="internet-chapter-screen" src="{{ '/assets/demo/internet/chapters/01.html' | relative_url }}" title="SEED Internet Emulator presentation" sandbox="allow-scripts" allow="fullscreen" allowfullscreen></iframe>
+    <nav class="internet-chapter-list" aria-label="Chapters">
+      {% for chapter in site.data.internet.demo.chapters %}
+        {% assign chapter_url = chapter.number | prepend: '/assets/demo/internet/chapters/' | append: '.html' %}
+        <a href="{{ chapter_url | relative_url }}" target="seed-demo-chapter" data-chapter{% if forloop.first %} aria-current="true"{% endif %}>
+          <span>{{ chapter.number }}</span>{% include shared/localized.html en=chapter.title zh=chapter.title_zh %}
+        </a>
+      {% endfor %}
+    </nav>
+  </section>
+</div>

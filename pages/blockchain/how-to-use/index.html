@@ -1,12 +1,21 @@
 ---
 permalink: /blockchain/how-to-use/
-layout: default
+layout: examples
 title: How to use
 title_zh: 使用指南
 parent_project: blockchain
 nav_key: blockchain
-items: []
 ---
-{% comment %}Add usage guides to items above: type, title, description, and url.{% endcomment %}
-{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
-{% include shared/resource-page.html %}
+{% assign upstream = site.data.blockchain.upstream %}
+{% assign readme_base = upstream.repository | append: '/blob/' | append: upstream.branch | append: '/' %}
+<div class="container examples-page example-readme-page">
+  <article class="readme-content chain-readme">
+    <div class="readme-toolbar chain-readme-toolbar">
+      {% include blockchain-demo/breadcrumb.html %}
+      <div data-language-block="en"><a href="{{ readme_base }}README.md">View README on GitHub {% include shared/icon.html name="external" %}</a></div>
+      <div data-language-block="zh"><a href="{{ readme_base }}README.zh-CN.md">在 GitHub 查看 README {% include shared/icon.html name="external" %}</a></div>
+    </div>
+    {% include blockchain-demo/readme.html file="blockchain-demo/start-en.md" language="en" %}
+    {% include blockchain-demo/readme.html file="blockchain-demo/start-zh.md" language="zh" %}
+  </article>
+</div>

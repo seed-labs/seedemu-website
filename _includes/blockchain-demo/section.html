@@ -1,0 +1,37 @@
+{% if include.kind == 'tools' %}
+  <div class="chain-tools">
+    <section class="chain-tool-group">
+      <h3>{% include shared/localized.html zh="定制 API" en="Customized APIs" %}</h3>
+      <p>{% include shared/localized.html zh="ChainSEED 支持自定义创世区块、客户端软件等。" en="ChainSEED supports customization of genesis blocks, client software, and other settings." %}</p>
+    </section>
+    <section class="chain-tool-group">
+      <h3>{% include shared/localized.html zh="实验工具" en="Experimental tools" %}</h3>
+      {% include blockchain-demo/figures.html group="monitoring" %}
+      <h4>Transaction Generator</h4>
+      <p>{% include shared/localized.html zh="按 Ethereum 主网的实际交易构成生成负载，也支持自定义比例。" en="Generate transaction workloads based on actual Ethereum mainnet transaction ratios, or customize the mix." %}</p>
+    </section>
+    <section class="chain-tool-group">
+      <h3>{% include shared/localized.html zh="集成现有软件" en="Integration with existing software" %}</h3>
+      {% include blockchain-demo/figures.html group="integration" %}
+    </section>
+  </div>
+{% elsif include.kind == 'scale' %}
+  <dl class="chain-scale">
+    <div>
+      <dt>Ethereum</dt>
+      <dd class="chain-scale-value">≈5%</dd>
+      <dd>{% include shared/localized.html zh="共识节点和执行节点各 400 个，60,000 个验证者身份。" en="400 consensus nodes, 400 execution nodes, and 60,000 validator identities." %}</dd>
+    </div>
+    <div>
+      <dt>Monero</dt>
+      <dd class="chain-scale-value">≈14.5%</dd>
+      <dd>{% include shared/localized.html zh="1,200 个节点，最多 200 个活跃矿工。" en="1,200 nodes with up to 200 active miners." %}</dd>
+    </div>
+    <div>
+      <dt>Solana</dt>
+      <dd class="chain-scale-value">≈31%</dd>
+      <dd>{% include shared/localized.html zh="200 个节点，持续完成区块最终确认。" en="200 nodes sustaining block finalization." %}</dd>
+    </div>
+  </dl>
+  <p class="deck-table-note">{% include shared/localized.html zh="比例为演示材料中的主网规模对比。Monero 以 8,273 个 P2P 对等节点为基准，Solana 以 650 个共识验证节点为基准。" en="Mainnet comparisons are from the project demonstration: Monero used a snapshot of 8,273 P2P peers, and Solana used a benchmark of 650 consensus validators." %}</p>
+{% endif %}

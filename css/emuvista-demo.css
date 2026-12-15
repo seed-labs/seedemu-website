@@ -1,0 +1,43 @@
+.emuvista-scenes {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.emuvista-scenes h3 { margin-bottom: 14px; font-size: 19px; }
+.emuvista-scenes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.emuvista-scenes-grid .deck-figure { margin: 0; min-width: 0; }
+.emuvista-scenes-grid img { display: block; aspect-ratio: 16 / 9; height: auto; object-fit: cover; }
+.emuvista-example-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.emuvista-example-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 650;
+}
+.emuvista-example-links a:hover { text-decoration: underline; }
+.emuvista-example-links .icon { width: 14px; height: 14px; }
+.emuvista-case-study {
+  margin-top: 28px;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--line);
+}
+.emuvista-case-study h3 { margin: 6px 0 8px; font-size: 20px; }
+.emuvista-case-study p { margin: 0; color: var(--muted); }
+.emuvista-case-study .emuvista-case-partner { color: var(--accent); font-size: 13px; font-weight: 700; }
+
+@media (max-width: 600px) {
+  .emuvista-scenes-grid { grid-template-columns: 1fr; }
+}

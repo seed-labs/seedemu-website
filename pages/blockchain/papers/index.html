@@ -1,0 +1,15 @@
+---
+permalink: /blockchain/papers/
+layout: default
+title: ChainSEED Papers
+title_zh: ChainSEED 论文
+parent_project: blockchain
+nav_key: blockchain
+items:
+  - type: arXiv
+    title: "ChainSEED: A Scalable, High-Fidelity Blockchain Emulator"
+    description: "Qishu Jin, Wenliang Du, and Kairui Feng, arXiv:2610.31188."
+    url: https://arxiv.org/abs/2610.31188
+---
+{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
+{% include shared/resource-page.html %}

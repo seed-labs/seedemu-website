@@ -1,0 +1,771 @@
+<svg data-architecture-rack xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 660" width="920" height="660" role="img" aria-label="SEED Emulator layers and modules" font-family="Arial, Microsoft YaHei, sans-serif">
+<defs>
+<clipPath id="trayWindow">
+<rect x="50" y="186" width="820" height="431" rx="6"/>
+</clipPath>
+<linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#fdfefd"/>
+<stop offset="1" stop-color="#e4eae7"/>
+</linearGradient>
+<linearGradient id="cavity" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#dce5e0"/>
+<stop offset="1" stop-color="#f2f5f2"/>
+</linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+<stop stop-color="#a37a35"/>
+<stop offset="1" stop-color="#ecd49a"/>
+</linearGradient>
+<linearGradient id="baseBoard" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#eff8f3"/>
+<stop offset="1" stop-color="#dcece1"/>
+</linearGradient>
+<linearGradient id="baseChip" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#f4faf6"/>
+<stop offset="1" stop-color="#cde3d7"/>
+</linearGradient>
+<linearGradient id="routeBoard" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#f2f7fa"/>
+<stop offset="1" stop-color="#e0eaf1"/>
+</linearGradient>
+<linearGradient id="routeChip" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#f5f9fc"/>
+<stop offset="1" stop-color="#d6e5ee"/>
+</linearGradient>
+<linearGradient id="serviceBoard" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#fdf9ef"/>
+<stop offset="1" stop-color="#f2e8d3"/>
+</linearGradient>
+<linearGradient id="serviceChip" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#fffaf0"/>
+<stop offset="1" stop-color="#f1e1c3"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="920" height="660" rx="0" fill="white" />
+<path d="M34 22H886l12 12v589l-12 12H34l-12 -12V34Z" fill="#d4ded8" stroke="none" stroke-width="0" />
+<path d="M34 17H886l12 12v589l-12 12H34l-12 -12V29Z" fill="url(#shell)" stroke="#537467" stroke-width="2.8" />
+<path d="M38 23H882l10 10v581l-10 10H38l-10 -10V33Z" fill="none" stroke="#fff" stroke-width="1.4" />
+<line x1="42" y1="177" x2="878" y2="177" stroke="#82978b" stroke-width="2" />
+<line x1="42" y1="180" x2="878" y2="180" stroke="white" stroke-width="2" />
+<text x="67" y="118" font-size="49" fill="#183f3b" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="700">SEED Emulator</text>
+<line x1="464" y1="46" x2="464" y2="150" stroke="#b2c0b7" stroke-width="1.6" />
+<rect x="484" y="27" width="363" height="145" rx="7" fill="#f9fbf9" stroke="#b6c5bc" stroke-width="1.6"/>
+<svg id="seed-stack-topology" x="500" y="31" width="329" height="138" viewBox="0 0 420 220" fill="none" overflow="visible">
+
+
+  <g class="topo-base">
+
+
+    <g class="topo-links">
+
+
+      <path d="M58,55 L21,49" stroke="#307a80" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M58,55 L39,27" stroke="#307a80" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M58,55 L70,25" stroke="#307a80" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M58,55 L91,43" stroke="#307a80" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M58,55 L27,73" stroke="#307a80" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M58,55 L88,77" stroke="#307a80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M88,77 L116,103" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M164,38 L131,30" stroke="#8a7040" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M164,38 L154,15" stroke="#8a7040" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M164,38 L181,16" stroke="#8a7040" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M164,38 L195,31" stroke="#8a7040" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M164,38 L146,66" stroke="#8a7040" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M146,66 L116,103" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M164,38 L192,52" stroke="#8a7040" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M192,52 L230,78" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M311,46 L285,28" stroke="#6f5f95" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M311,46 L309,21" stroke="#6f5f95" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M311,46 L337,32" stroke="#6f5f95" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M311,46 L345,54" stroke="#6f5f95" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M311,46 L277,61" stroke="#6f5f95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M277,61 L230,78" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M311,46 L293,88" stroke="#6f5f95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M293,88 L235,140" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M359,118 L365,90" stroke="#598454" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M359,118 L393,101" stroke="#598454" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M359,118 L398,123" stroke="#598454" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M359,118 L379,142" stroke="#598454" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M359,118 L313,126" stroke="#598454" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M313,126 L235,140" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M302,178 L333,168" stroke="#a96657" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M302,178 L335,190" stroke="#a96657" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M302,178 L309,202" stroke="#a96657" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M302,178 L284,195" stroke="#a96657" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M302,178 L272,157" stroke="#a96657" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M272,157 L235,140" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M146,172 L115,174" stroke="#537a9b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M146,172 L127,196" stroke="#537a9b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M146,172 L155,199" stroke="#537a9b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M146,172 L178,180" stroke="#537a9b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M146,172 L134,136" stroke="#537a9b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M134,136 L116,103" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M146,172 L186,160" stroke="#537a9b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M186,160 L235,140" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+      <path d="M49,146 L21,133" stroke="#70824d" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M49,146 L16,157" stroke="#70824d" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M49,146 L39,171" stroke="#70824d" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M49,146 L66,170" stroke="#70824d" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".65" />
+
+
+      <path d="M49,146 L83,128" stroke="#70824d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".72" />
+
+
+      <path d="M83,128 L116,103" stroke="#7b92a8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+
+    </g>
+
+
+  </g>
+
+
+  <g class="topo-route">
+
+
+    <path d="M58,55 L88,77 L116,103 L146,66 L164,38 L192,52 L230,78 L277,61 L311,46" stroke="#536eb4" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+
+
+  </g>
+
+
+  <g class="topo-base">
+
+
+    <g class="topo-hosts">
+
+
+      <polygon points="25.20,49.00 23.10,52.64 18.90,52.64 16.80,49.00 18.90,45.36 23.10,45.36" fill="#9ad3ca" stroke="#307a80" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="43.20,27.00 41.10,30.64 36.90,30.64 34.80,27.00 36.90,23.36 41.10,23.36" fill="#9ad3ca" stroke="#307a80" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="74.20,25.00 72.10,28.64 67.90,28.64 65.80,25.00 67.90,21.36 72.10,21.36" fill="#9ad3ca" stroke="#307a80" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="95.20,43.00 93.10,46.64 88.90,46.64 86.80,43.00 88.90,39.36 93.10,39.36" fill="#9ad3ca" stroke="#307a80" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="31.20,73.00 29.10,76.64 24.90,76.64 22.80,73.00 24.90,69.36 29.10,69.36" fill="#9ad3ca" stroke="#307a80" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="135.20,30.00 133.10,33.64 128.90,33.64 126.80,30.00 128.90,26.36 133.10,26.36" fill="#e3bd70" stroke="#8a7040" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="158.20,15.00 156.10,18.64 151.90,18.64 149.80,15.00 151.90,11.36 156.10,11.36" fill="#e3bd70" stroke="#8a7040" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="185.20,16.00 183.10,19.64 178.90,19.64 176.80,16.00 178.90,12.36 183.10,12.36" fill="#e3bd70" stroke="#8a7040" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="199.20,31.00 197.10,34.64 192.90,34.64 190.80,31.00 192.90,27.36 197.10,27.36" fill="#e3bd70" stroke="#8a7040" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="289.20,28.00 287.10,31.64 282.90,31.64 280.80,28.00 282.90,24.36 287.10,24.36" fill="#bcabd4" stroke="#6f5f95" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="313.20,21.00 311.10,24.64 306.90,24.64 304.80,21.00 306.90,17.36 311.10,17.36" fill="#bcabd4" stroke="#6f5f95" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="341.20,32.00 339.10,35.64 334.90,35.64 332.80,32.00 334.90,28.36 339.10,28.36" fill="#bcabd4" stroke="#6f5f95" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="349.20,54.00 347.10,57.64 342.90,57.64 340.80,54.00 342.90,50.36 347.10,50.36" fill="#bcabd4" stroke="#6f5f95" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="369.20,90.00 367.10,93.64 362.90,93.64 360.80,90.00 362.90,86.36 367.10,86.36" fill="#b1d391" stroke="#598454" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="397.20,101.00 395.10,104.64 390.90,104.64 388.80,101.00 390.90,97.36 395.10,97.36" fill="#b1d391" stroke="#598454" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="402.20,123.00 400.10,126.64 395.90,126.64 393.80,123.00 395.90,119.36 400.10,119.36" fill="#b1d391" stroke="#598454" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="383.20,142.00 381.10,145.64 376.90,145.64 374.80,142.00 376.90,138.36 381.10,138.36" fill="#b1d391" stroke="#598454" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="337.20,168.00 335.10,171.64 330.90,171.64 328.80,168.00 330.90,164.36 335.10,164.36" fill="#eab19f" stroke="#a96657" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="339.20,190.00 337.10,193.64 332.90,193.64 330.80,190.00 332.90,186.36 337.10,186.36" fill="#eab19f" stroke="#a96657" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="313.20,202.00 311.10,205.64 306.90,205.64 304.80,202.00 306.90,198.36 311.10,198.36" fill="#eab19f" stroke="#a96657" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="288.20,195.00 286.10,198.64 281.90,198.64 279.80,195.00 281.90,191.36 286.10,191.36" fill="#eab19f" stroke="#a96657" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="119.20,174.00 117.10,177.64 112.90,177.64 110.80,174.00 112.90,170.36 117.10,170.36" fill="#a7c9df" stroke="#537a9b" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="131.20,196.00 129.10,199.64 124.90,199.64 122.80,196.00 124.90,192.36 129.10,192.36" fill="#a7c9df" stroke="#537a9b" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="159.20,199.00 157.10,202.64 152.90,202.64 150.80,199.00 152.90,195.36 157.10,195.36" fill="#a7c9df" stroke="#537a9b" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="182.20,180.00 180.10,183.64 175.90,183.64 173.80,180.00 175.90,176.36 180.10,176.36" fill="#a7c9df" stroke="#537a9b" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="25.20,133.00 23.10,136.64 18.90,136.64 16.80,133.00 18.90,129.36 23.10,129.36" fill="#c1d39b" stroke="#70824d" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="20.20,157.00 18.10,160.64 13.90,160.64 11.80,157.00 13.90,153.36 18.10,153.36" fill="#c1d39b" stroke="#70824d" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="43.20,171.00 41.10,174.64 36.90,174.64 34.80,171.00 36.90,167.36 41.10,167.36" fill="#c1d39b" stroke="#70824d" stroke-width="0.9" stroke-linejoin="round" />
+
+
+      <polygon points="70.20,170.00 68.10,173.64 63.90,173.64 61.80,170.00 63.90,166.36 68.10,166.36" fill="#c1d39b" stroke="#70824d" stroke-width="0.9" stroke-linejoin="round" />
+
+
+    </g>
+
+
+    <g class="topo-routers">
+
+
+      <circle cx="88" cy="77" r="4.45" fill="#9ad3ca" stroke="#307a80" stroke-width="1.15" />
+
+
+      <polygon points="58.00,48.10 65.30,55.00 58.00,61.90 50.70,55.00" fill="#9ad3ca" stroke="#307a80" stroke-width="1.35" stroke-linejoin="round" />
+
+
+      <circle cx="146" cy="66" r="4.45" fill="#e3bd70" stroke="#8a7040" stroke-width="1.15" />
+
+
+      <circle cx="192" cy="52" r="4.45" fill="#e3bd70" stroke="#8a7040" stroke-width="1.15" />
+
+
+      <polygon points="164.00,31.10 171.30,38.00 164.00,44.90 156.70,38.00" fill="#e3bd70" stroke="#8a7040" stroke-width="1.35" stroke-linejoin="round" />
+
+
+      <circle cx="277" cy="61" r="4.45" fill="#bcabd4" stroke="#6f5f95" stroke-width="1.15" />
+
+
+      <circle cx="293" cy="88" r="4.45" fill="#bcabd4" stroke="#6f5f95" stroke-width="1.15" />
+
+
+      <polygon points="311.00,39.10 318.30,46.00 311.00,52.90 303.70,46.00" fill="#bcabd4" stroke="#6f5f95" stroke-width="1.35" stroke-linejoin="round" />
+
+
+      <circle cx="313" cy="126" r="4.45" fill="#b1d391" stroke="#598454" stroke-width="1.15" />
+
+
+      <polygon points="359.00,111.10 366.30,118.00 359.00,124.90 351.70,118.00" fill="#b1d391" stroke="#598454" stroke-width="1.35" stroke-linejoin="round" />
+
+
+      <circle cx="272" cy="157" r="4.45" fill="#eab19f" stroke="#a96657" stroke-width="1.15" />
+
+
+      <polygon points="302.00,171.10 309.30,178.00 302.00,184.90 294.70,178.00" fill="#eab19f" stroke="#a96657" stroke-width="1.35" stroke-linejoin="round" />
+
+
+      <circle cx="134" cy="136" r="4.45" fill="#a7c9df" stroke="#537a9b" stroke-width="1.15" />
+
+
+      <circle cx="186" cy="160" r="4.45" fill="#a7c9df" stroke="#537a9b" stroke-width="1.15" />
+
+
+      <polygon points="146.00,165.10 153.30,172.00 146.00,178.90 138.70,172.00" fill="#a7c9df" stroke="#537a9b" stroke-width="1.35" stroke-linejoin="round" />
+
+
+      <circle cx="83" cy="128" r="4.45" fill="#c1d39b" stroke="#70824d" stroke-width="1.15" />
+
+
+      <polygon points="49.00,139.10 56.30,146.00 49.00,152.90 41.70,146.00" fill="#c1d39b" stroke="#70824d" stroke-width="1.35" stroke-linejoin="round" />
+
+
+    </g>
+
+
+    <g class="topo-ix">
+
+
+      <polygon points="124.40,103.00 119.38,104.95 120.20,110.27 116.00,106.90 111.80,110.27 112.62,104.95 107.60,103.00 112.62,101.05 111.80,95.73 116.00,99.10 120.20,95.73 119.38,101.05" fill="#4881b8" stroke="#2f5c8d" stroke-width="1.15" stroke-linejoin="round" />
+
+
+      <circle cx="116" cy="103" r="1.85" fill="white" stroke="none" stroke-width="0" />
+
+
+      <polygon points="238.40,78.00 233.38,79.95 234.20,85.27 230.00,81.90 225.80,85.27 226.62,79.95 221.60,78.00 226.62,76.05 225.80,70.73 230.00,74.10 234.20,70.73 233.38,76.05" fill="#4881b8" stroke="#2f5c8d" stroke-width="1.15" stroke-linejoin="round" />
+
+
+      <circle cx="230" cy="78" r="1.85" fill="white" stroke="none" stroke-width="0" />
+
+
+      <polygon points="243.40,140.00 238.38,141.95 239.20,147.27 235.00,143.90 230.80,147.27 231.62,141.95 226.60,140.00 231.62,138.05 230.80,132.73 235.00,136.10 239.20,132.73 238.38,138.05" fill="#4881b8" stroke="#2f5c8d" stroke-width="1.15" stroke-linejoin="round" />
+
+
+      <circle cx="235" cy="140" r="1.85" fill="white" stroke="none" stroke-width="0" />
+
+
+    </g>
+
+
+  </g>
+
+
+  <g class="topo-service">
+
+
+    <circle cx="21" cy="49" r="7.4" fill="none" stroke="#a57226" stroke-width="1.5" />
+
+
+    <circle cx="181" cy="16" r="7.4" fill="none" stroke="#a57226" stroke-width="1.5" />
+
+
+    <circle cx="393" cy="101" r="7.4" fill="none" stroke="#a57226" stroke-width="1.5" />
+
+
+    <circle cx="309" cy="202" r="7.4" fill="none" stroke="#a57226" stroke-width="1.5" />
+
+
+  </g>
+
+
+</svg>
+<circle cx="40" cy="35" r="4.1" fill="#d3dbd5" stroke="#8d9d94" stroke-width="1"/>
+<line x1="37.75" y1="36.4" x2="42.25" y2="33.6" stroke="#7b8f83" stroke-width="1.4" />
+<circle cx="878" cy="35" r="4.1" fill="#d3dbd5" stroke="#8d9d94" stroke-width="1"/>
+<line x1="875.75" y1="36.4" x2="880.25" y2="33.6" stroke="#7b8f83" stroke-width="1.4" />
+<circle cx="40" cy="612" r="4.1" fill="#d3dbd5" stroke="#8d9d94" stroke-width="1"/>
+<line x1="37.75" y1="613.4" x2="42.25" y2="610.6" stroke="#7b8f83" stroke-width="1.4" />
+<circle cx="878" cy="612" r="4.1" fill="#d3dbd5" stroke="#8d9d94" stroke-width="1"/>
+<line x1="875.75" y1="613.4" x2="880.25" y2="610.6" stroke="#7b8f83" stroke-width="1.4" />
+<path d="M55 185H865l5 5v422l-5 5H55l-5 -5V190Z" fill="url(#cavity)" stroke="#95a69c" stroke-width="2" />
+<line x1="55" y1="187" x2="865" y2="187" stroke="#c0cdc3" stroke-width="2" />
+<path d="M67 494H853l6 6v97l-6 6H67l-6 -6V500Z" fill="#e4ebe6" stroke="#c8d3cb" stroke-width="1.3" />
+<line x1="68" y1="497" x2="852" y2="497" stroke="#cfdbd2" stroke-width="2" />
+<path d="M61 599h798v5l-5 5H66l-5-5Z" fill="#a0b2a7" stroke="none" stroke-width="0" />
+<rect x="74" y="600" width="771" height="5" rx="2" fill="#728a7d" />
+<rect x="83" y="607" width="752" height="2" rx="1" fill="#f9fbfa" />
+<rect x="62" y="529" width="9" height="31" rx="2" fill="#a1b4a7" />
+<rect x="850" y="529" width="9" height="31" rx="2" fill="#a1b4a7" />
+<path d="M67 350H853l6 6v97l-6 6H67l-6 -6V356Z" fill="#e4ebe6" stroke="#c8d3cb" stroke-width="1.3" />
+<line x1="68" y1="353" x2="852" y2="353" stroke="#cfdbd2" stroke-width="2" />
+<path d="M61 455h798v5l-5 5H66l-5-5Z" fill="#a0b2a7" stroke="none" stroke-width="0" />
+<rect x="74" y="456" width="771" height="5" rx="2" fill="#728a7d" />
+<rect x="83" y="463" width="752" height="2" rx="1" fill="#f9fbfa" />
+<rect x="62" y="385" width="9" height="31" rx="2" fill="#a1b4a7" />
+<rect x="850" y="385" width="9" height="31" rx="2" fill="#a1b4a7" />
+<path d="M67 206H853l6 6v97l-6 6H67l-6 -6V212Z" fill="#e4ebe6" stroke="#c8d3cb" stroke-width="1.3" />
+<line x1="68" y1="209" x2="852" y2="209" stroke="#cfdbd2" stroke-width="2" />
+<path d="M61 311h798v5l-5 5H66l-5-5Z" fill="#a0b2a7" stroke="none" stroke-width="0" />
+<rect x="74" y="312" width="771" height="5" rx="2" fill="#728a7d" />
+<rect x="83" y="319" width="752" height="2" rx="1" fill="#f9fbfa" />
+<rect x="62" y="241" width="9" height="31" rx="2" fill="#a1b4a7" />
+<rect x="850" y="241" width="9" height="31" rx="2" fill="#a1b4a7" />
+<g clip-path="url(#trayWindow)">
+<g transform="translate(0,485)">
+<g id="guide-base" opacity="0">
+<line x1="75" y1="-125" x2="75" y2="0" stroke="#438270" stroke-width="1.6" stroke-dasharray="5 6"/>
+<line x1="845" y1="-125" x2="845" y2="0" stroke="#438270" stroke-width="1.6" stroke-dasharray="5 6"/>
+</g>
+<g id="board-base">
+<path d="M66 8L79 1H841L854 8V104L847 112H73L66 104Z" fill="url(#baseBoard)" stroke="#438270" stroke-width="2.4" />
+<path d="M66 104L73 111H847L854 104V115L847 122H73L66 115Z" fill="#9fbdae" stroke="#438270" stroke-width="2.1" />
+<line x1="78" y1="114" x2="842" y2="114" stroke="#fff" stroke-width="1.3" opacity=".72"/>
+<circle cx="76" cy="15" r="2.65" fill="#fff" stroke="#438270" stroke-width="1.1"/>
+<circle cx="76" cy="95" r="2.65" fill="#fff" stroke="#438270" stroke-width="1.1"/>
+<circle cx="844" cy="15" r="2.65" fill="#fff" stroke="#438270" stroke-width="1.1"/>
+<circle cx="844" cy="95" r="2.65" fill="#fff" stroke="#438270" stroke-width="1.1"/>
+<rect x="83" y="31" width="5" height="45" rx="1.6" fill="#438270" />
+<text x="101" y="67" font-size="32" data-rack-zh-size="32" fill="#195747" font-family="Microsoft YaHei, sans-serif" font-weight="700" data-rack-label="Base" data-rack-zh="基础层" data-rack-en-size="32">Base</text>
+<line x1="205" y1="26" x2="205" y2="83" stroke="#438270" stroke-width="1.15" opacity=".43"/>
+<line x1="232" y1="99" x2="823" y2="99" stroke="#438270" stroke-width="1.2" opacity=".45"/>
+<rect x="258.5" y="86" width="51" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="263.5" y="87.5" width="41" height="5.5" rx="1.2" fill="#344941" />
+<rect x="270.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="281.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="292.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="284" y1="94" x2="284" y2="99" stroke="#438270" stroke-width="1.4" opacity=".66"/>
+<circle cx="284" cy="99" r="1.65" fill="#438270" stroke="none" stroke-width="0"/>
+<rect x="421.33333333333337" y="86" width="73" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="426.33333333333337" y="87.5" width="63" height="5.5" rx="1.2" fill="#344941" />
+<rect x="433.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="444.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="455.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="466.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="477.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="457.83333333333337" y1="94" x2="457.83333333333337" y2="99" stroke="#438270" stroke-width="1.4" opacity=".66"/>
+<circle cx="457.83333333333337" cy="99" r="1.65" fill="#438270" stroke="none" stroke-width="0"/>
+<rect x="600.1666666666667" y="86" width="40" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="605.1666666666667" y="87.5" width="30" height="5.5" rx="1.2" fill="#344941" />
+<rect x="611.9666666666667" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="622.9666666666667" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="620.1666666666667" y1="94" x2="620.1666666666667" y2="99" stroke="#438270" stroke-width="1.4" opacity=".66"/>
+<circle cx="620.1666666666667" cy="99" r="1.65" fill="#438270" stroke="none" stroke-width="0"/>
+<rect x="728.0000000000001" y="86" width="62" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="733.0000000000001" y="87.5" width="52" height="5.5" rx="1.2" fill="#344941" />
+<rect x="739.8000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="750.8000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="761.8000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="772.8000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="759.0000000000001" y1="94" x2="759.0000000000001" y2="99" stroke="#438270" stroke-width="1.4" opacity=".66"/>
+<circle cx="759.0000000000001" cy="99" r="1.65" fill="#438270" stroke="none" stroke-width="0"/>
+</g>
+<g id="part-base-0">
+<path d="M270.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="274.25" y1="77" x2="274.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M281.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="285.25" y1="77" x2="285.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M292.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="296.25" y1="77" x2="296.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M229 27H339l5 5v43l-5 5H229l-5 -5V32Z" fill="#9fbdae" stroke="#438270" stroke-width="1.6" />
+<path d="M229 24H339l5 5v42.5l-5 5H229l-5 -5V29Z" fill="url(#baseChip)" stroke="#438270" stroke-width="2.05" />
+<line x1="234" y1="27" x2="334" y2="27" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="284" y="59.74" font-size="26" data-rack-zh-size="28" fill="#195747" text-anchor="middle" font-weight="700" data-rack-label="Routers" data-rack-zh="路由器" data-rack-en-size="26">Routers</text>
+</g>
+<g id="part-base-1">
+<path d="M433.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="437.08333333333337" y1="77" x2="437.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M444.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="448.08333333333337" y1="77" x2="448.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M455.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="459.08333333333337" y1="77" x2="459.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M466.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="470.08333333333337" y1="77" x2="470.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M477.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="481.08333333333337" y1="77" x2="481.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M366.33333333333337 21H549.3333333333334l5 5v49l-5 5H366.33333333333337l-5 -5V26Z" fill="#9fbdae" stroke="#438270" stroke-width="1.6" />
+<path d="M366.33333333333337 18H549.3333333333334l5 5v48.5l-5 5H366.33333333333337l-5 -5V23Z" fill="url(#baseChip)" stroke="#438270" stroke-width="2.05" />
+<line x1="371.33333333333337" y1="21" x2="544.3333333333334" y2="21" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="457.83333333333337" y="56.08" font-size="26" data-rack-zh-size="26" fill="#195747" text-anchor="middle" font-weight="700" data-rack-label="IXPs" data-rack-zh="数据交换中心" data-rack-en-size="26">IXPs</text>
+</g>
+<g id="part-base-2">
+<path d="M611.9666666666667 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="615.9166666666667" y1="77" x2="615.9166666666667" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M622.9666666666667 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="626.9166666666667" y1="77" x2="626.9166666666667" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M576.6666666666667 31H663.6666666666667l5 5v39l-5 5H576.6666666666667l-5 -5V36Z" fill="#9fbdae" stroke="#438270" stroke-width="1.6" />
+<path d="M576.6666666666667 28H663.6666666666667l5 5v38.5l-5 5H576.6666666666667l-5 -5V33Z" fill="url(#baseChip)" stroke="#438270" stroke-width="2.05" />
+<line x1="581.6666666666667" y1="31" x2="658.6666666666667" y2="31" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="620.1666666666667" y="61.74" font-size="25" data-rack-zh-size="28" fill="#195747" text-anchor="middle" font-weight="700" data-rack-label="Hosts" data-rack-zh="主机" data-rack-en-size="25">Hosts</text>
+</g>
+<g id="part-base-3">
+<path d="M739.8000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="743.7500000000001" y1="77" x2="743.7500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M750.8000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="754.7500000000001" y1="77" x2="754.7500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M761.8000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="765.7500000000001" y1="77" x2="765.7500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M772.8000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="776.7500000000001" y1="77" x2="776.7500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M691.0000000000001 25H827.0000000000001l5 5v45l-5 5H691.0000000000001l-5 -5V30Z" fill="#9fbdae" stroke="#438270" stroke-width="1.6" />
+<path d="M691.0000000000001 22H827.0000000000001l5 5v44.5l-5 5H691.0000000000001l-5 -5V27Z" fill="url(#baseChip)" stroke="#438270" stroke-width="2.05" />
+<line x1="696.0000000000001" y1="25" x2="822.0000000000001" y2="25" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="759.0000000000001" y="58.74" font-size="28" data-rack-zh-size="28" fill="#195747" text-anchor="middle" font-weight="700" data-rack-label="ASes" data-rack-zh="自治系统" data-rack-en-size="28">ASes</text>
+</g>
+</g>
+<g transform="translate(0,341)">
+<g id="guide-route" opacity="0">
+<line x1="75" y1="-125" x2="75" y2="0" stroke="#557e9b" stroke-width="1.6" stroke-dasharray="5 6"/>
+<line x1="845" y1="-125" x2="845" y2="0" stroke="#557e9b" stroke-width="1.6" stroke-dasharray="5 6"/>
+</g>
+<g id="board-route">
+<path d="M66 8L79 1H841L854 8V104L847 112H73L66 104Z" fill="url(#routeBoard)" stroke="#557e9b" stroke-width="2.4" />
+<path d="M66 104L73 111H847L854 104V115L847 122H73L66 115Z" fill="#a7bac7" stroke="#557e9b" stroke-width="2.1" />
+<line x1="78" y1="114" x2="842" y2="114" stroke="#fff" stroke-width="1.3" opacity=".72"/>
+<circle cx="76" cy="15" r="2.65" fill="#fff" stroke="#557e9b" stroke-width="1.1"/>
+<circle cx="76" cy="95" r="2.65" fill="#fff" stroke="#557e9b" stroke-width="1.1"/>
+<circle cx="844" cy="15" r="2.65" fill="#fff" stroke="#557e9b" stroke-width="1.1"/>
+<circle cx="844" cy="95" r="2.65" fill="#fff" stroke="#557e9b" stroke-width="1.1"/>
+<rect x="83" y="31" width="5" height="45" rx="1.6" fill="#557e9b" />
+<text x="101" y="67" font-size="25" data-rack-zh-size="32" fill="#2b526e" font-family="Microsoft YaHei, sans-serif" font-weight="700" data-rack-label="Routing" data-rack-zh="路由层" data-rack-en-size="25">Routing</text>
+<line x1="205" y1="26" x2="205" y2="83" stroke="#557e9b" stroke-width="1.15" opacity=".43"/>
+<line x1="232" y1="99" x2="823" y2="99" stroke="#557e9b" stroke-width="1.2" opacity=".45"/>
+<rect x="257.5" y="86" width="62" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="262.5" y="87.5" width="52" height="5.5" rx="1.2" fill="#344941" />
+<rect x="269.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="280.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="291.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="302.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="288.5" y1="94" x2="288.5" y2="99" stroke="#557e9b" stroke-width="1.4" opacity=".66"/>
+<circle cx="288.5" cy="99" r="1.65" fill="#557e9b" stroke="none" stroke-width="0"/>
+<rect x="392.5" y="86" width="62" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="397.5" y="87.5" width="52" height="5.5" rx="1.2" fill="#344941" />
+<rect x="404.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="415.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="426.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="437.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="423.5" y1="94" x2="423.5" y2="99" stroke="#557e9b" stroke-width="1.4" opacity=".66"/>
+<circle cx="423.5" cy="99" r="1.65" fill="#557e9b" stroke="none" stroke-width="0"/>
+<rect x="526.5" y="86" width="51" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="531.5" y="87.5" width="41" height="5.5" rx="1.2" fill="#344941" />
+<rect x="538.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="549.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="560.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="552" y1="94" x2="552" y2="99" stroke="#557e9b" stroke-width="1.4" opacity=".66"/>
+<circle cx="552" cy="99" r="1.65" fill="#557e9b" stroke="none" stroke-width="0"/>
+<rect x="646" y="86" width="40" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="651" y="87.5" width="30" height="5.5" rx="1.2" fill="#344941" />
+<rect x="657.8" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="668.8" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="666" y1="94" x2="666" y2="99" stroke="#557e9b" stroke-width="1.4" opacity=".66"/>
+<circle cx="666" cy="99" r="1.65" fill="#557e9b" stroke="none" stroke-width="0"/>
+<rect x="751.5" y="86" width="51" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="756.5" y="87.5" width="41" height="5.5" rx="1.2" fill="#344941" />
+<rect x="763.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="774.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="785.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="777" y1="94" x2="777" y2="99" stroke="#557e9b" stroke-width="1.4" opacity=".66"/>
+<circle cx="777" cy="99" r="1.65" fill="#557e9b" stroke="none" stroke-width="0"/>
+</g>
+<g id="part-route-0">
+<path d="M269.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="273.25" y1="77" x2="273.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M280.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="284.25" y1="77" x2="284.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M291.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="295.25" y1="77" x2="295.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M302.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="306.25" y1="77" x2="306.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M229 23H348l5 5v47l-5 5H229l-5 -5V28Z" fill="#a7bac7" stroke="#557e9b" stroke-width="1.6" />
+<path d="M229 20H348l5 5v46.5l-5 5H229l-5 -5V25Z" fill="url(#routeChip)" stroke="#557e9b" stroke-width="2.05" />
+<line x1="234" y1="23" x2="343" y2="23" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="288.5" y="57.68" font-size="27" fill="#2b526e" text-anchor="middle" font-weight="700">SCION</text>
+</g>
+<g id="part-route-1">
+<path d="M404.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="408.25" y1="77" x2="408.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M415.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="419.25" y1="77" x2="419.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M426.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="430.25" y1="77" x2="430.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M437.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="441.25" y1="77" x2="441.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M374 25H473l5 5v45l-5 5H374l-5 -5V30Z" fill="#a7bac7" stroke="#557e9b" stroke-width="1.6" />
+<path d="M374 22H473l5 5v44.5l-5 5H374l-5 -5V27Z" fill="url(#routeChip)" stroke="#557e9b" stroke-width="2.05" />
+<line x1="379" y1="25" x2="468" y2="25" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="423.5" y="59.36" font-size="29" fill="#2b526e" text-anchor="middle" font-weight="700">BGP</text>
+</g>
+<g id="part-route-2">
+<path d="M538.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="542.25" y1="77" x2="542.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M549.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="553.25" y1="77" x2="553.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M560.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="564.25" y1="77" x2="564.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M499 29H605l5 5v41l-5 5H499l-5 -5V34Z" fill="#a7bac7" stroke="#557e9b" stroke-width="1.6" />
+<path d="M499 26H605l5 5v40.5l-5 5H499l-5 -5V31Z" fill="url(#routeChip)" stroke="#557e9b" stroke-width="2.05" />
+<line x1="504" y1="29" x2="600" y2="29" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="552" y="61.36" font-size="29" fill="#2b526e" text-anchor="middle" font-weight="700">OSPF</text>
+</g>
+<g id="part-route-3">
+<path d="M657.8 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="661.75" y1="77" x2="661.75" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M668.8 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="672.75" y1="77" x2="672.75" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M631 33H701l5 5v37l-5 5H631l-5 -5V38Z" fill="#a7bac7" stroke="#557e9b" stroke-width="1.6" />
+<path d="M631 30H701l5 5v36.5l-5 5H631l-5 -5V35Z" fill="url(#routeChip)" stroke="#557e9b" stroke-width="2.05" />
+<line x1="636" y1="33" x2="696" y2="33" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="666" y="63.36" font-size="29" fill="#2b526e" text-anchor="middle" font-weight="700">RIP</text>
+</g>
+<g id="part-route-4">
+<path d="M763.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="767.25" y1="77" x2="767.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M774.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="778.25" y1="77" x2="778.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M785.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="789.25" y1="77" x2="789.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M727 29H827l5 5v41l-5 5H727l-5 -5V34Z" fill="#a7bac7" stroke="#557e9b" stroke-width="1.6" />
+<path d="M727 26H827l5 5v40.5l-5 5H727l-5 -5V31Z" fill="url(#routeChip)" stroke="#557e9b" stroke-width="2.05" />
+<line x1="732" y1="29" x2="822" y2="29" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="777" y="61.36" font-size="29" fill="#2b526e" text-anchor="middle" font-weight="700">MPLS</text>
+</g>
+</g>
+<g transform="translate(0,197)">
+<g id="guide-service" opacity="0">
+<line x1="75" y1="-125" x2="75" y2="0" stroke="#a37c44" stroke-width="1.6" stroke-dasharray="5 6"/>
+<line x1="845" y1="-125" x2="845" y2="0" stroke="#a37c44" stroke-width="1.6" stroke-dasharray="5 6"/>
+</g>
+<g id="board-service">
+<path d="M66 8L79 1H841L854 8V104L847 112H73L66 104Z" fill="url(#serviceBoard)" stroke="#a37c44" stroke-width="2.4" />
+<path d="M66 104L73 111H847L854 104V115L847 122H73L66 115Z" fill="#c9b79a" stroke="#a37c44" stroke-width="2.1" />
+<line x1="78" y1="114" x2="842" y2="114" stroke="#fff" stroke-width="1.3" opacity=".72"/>
+<circle cx="76" cy="15" r="2.65" fill="#fff" stroke="#a37c44" stroke-width="1.1"/>
+<circle cx="76" cy="95" r="2.65" fill="#fff" stroke="#a37c44" stroke-width="1.1"/>
+<circle cx="844" cy="15" r="2.65" fill="#fff" stroke="#a37c44" stroke-width="1.1"/>
+<circle cx="844" cy="95" r="2.65" fill="#fff" stroke="#a37c44" stroke-width="1.1"/>
+<rect x="83" y="31" width="5" height="45" rx="1.6" fill="#a37c44" />
+<text x="101" y="67" font-size="24" data-rack-zh-size="32" fill="#765326" font-family="Microsoft YaHei, sans-serif" font-weight="700" data-rack-label="Services" data-rack-zh="服务层" data-rack-en-size="24">Services</text>
+<line x1="205" y1="26" x2="205" y2="83" stroke="#a37c44" stroke-width="1.15" opacity=".43"/>
+<line x1="232" y1="99" x2="823" y2="99" stroke="#a37c44" stroke-width="1.2" opacity=".45"/>
+<rect x="262.5" y="86" width="62" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="267.5" y="87.5" width="52" height="5.5" rx="1.2" fill="#344941" />
+<rect x="274.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="285.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="296.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="307.3" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="293.5" y1="94" x2="293.5" y2="99" stroke="#a37c44" stroke-width="1.4" opacity=".66"/>
+<circle cx="293.5" cy="99" r="1.65" fill="#a37c44" stroke="none" stroke-width="0"/>
+<rect x="417.33333333333337" y="86" width="40" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="422.33333333333337" y="87.5" width="30" height="5.5" rx="1.2" fill="#344941" />
+<rect x="429.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="440.1333333333334" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="437.33333333333337" y1="94" x2="437.33333333333337" y2="99" stroke="#a37c44" stroke-width="1.4" opacity=".66"/>
+<circle cx="437.33333333333337" cy="99" r="1.65" fill="#a37c44" stroke="none" stroke-width="0"/>
+<rect x="556.1666666666667" y="86" width="51" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="561.1666666666667" y="87.5" width="41" height="5.5" rx="1.2" fill="#344941" />
+<rect x="567.9666666666667" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="578.9666666666667" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="589.9666666666667" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="581.6666666666667" y1="94" x2="581.6666666666667" y2="99" stroke="#a37c44" stroke-width="1.4" opacity=".66"/>
+<circle cx="581.6666666666667" cy="99" r="1.65" fill="#a37c44" stroke="none" stroke-width="0"/>
+<rect x="719.5000000000001" y="86" width="62" height="9" rx="2" fill="#9ba99f" stroke="#718277" stroke-width="1"/>
+<rect x="724.5000000000001" y="87.5" width="52" height="5.5" rx="1.2" fill="#344941" />
+<rect x="731.3000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="742.3000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="753.3000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<rect x="764.3000000000001" y="88" width="5.4" height="4.5" rx="1" fill="#142d23" />
+<line x1="750.5000000000001" y1="94" x2="750.5000000000001" y2="99" stroke="#a37c44" stroke-width="1.4" opacity=".66"/>
+<circle cx="750.5000000000001" cy="99" r="1.65" fill="#a37c44" stroke="none" stroke-width="0"/>
+</g>
+<g id="part-service-0">
+<path d="M274.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="278.25" y1="77" x2="278.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M285.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="289.25" y1="77" x2="289.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M296.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="300.25" y1="77" x2="300.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M307.3 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="311.25" y1="77" x2="311.25" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M229 23H358l5 5v47l-5 5H229l-5 -5V28Z" fill="#c9b79a" stroke="#a37c44" stroke-width="1.6" />
+<path d="M229 20H358l5 5v46.5l-5 5H229l-5 -5V25Z" fill="url(#serviceChip)" stroke="#a37c44" stroke-width="2.05" />
+<line x1="234" y1="23" x2="353" y2="23" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="293.5" y="58.36" font-size="29" fill="#765326" text-anchor="middle" font-weight="700">DNS</text>
+</g>
+<g id="part-service-1">
+<path d="M429.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="433.08333333333337" y1="77" x2="433.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M440.1333333333334 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="444.08333333333337" y1="77" x2="444.08333333333337" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M385.33333333333337 32H489.33333333333337l5 5v38l-5 5H385.33333333333337l-5 -5V37Z" fill="#c9b79a" stroke="#a37c44" stroke-width="1.6" />
+<path d="M385.33333333333337 29H489.33333333333337l5 5v37.5l-5 5H385.33333333333337l-5 -5V34Z" fill="url(#serviceChip)" stroke="#a37c44" stroke-width="2.05" />
+<line x1="390.33333333333337" y1="32" x2="484.33333333333337" y2="32" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="437.33333333333337" y="62.86" font-size="29" fill="#765326" text-anchor="middle" font-weight="700">PKI</text>
+</g>
+<g id="part-service-2">
+<path d="M567.9666666666667 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="571.9166666666667" y1="77" x2="571.9166666666667" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M578.9666666666667 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="582.9166666666667" y1="77" x2="582.9166666666667" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M589.9666666666667 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="593.9166666666667" y1="77" x2="593.9166666666667" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M516.6666666666667 28H646.6666666666667l5 5v42l-5 5H516.6666666666667l-5 -5V33Z" fill="#c9b79a" stroke="#a37c44" stroke-width="1.6" />
+<path d="M516.6666666666667 25H646.6666666666667l5 5v41.5l-5 5H516.6666666666667l-5 -5V30Z" fill="url(#serviceChip)" stroke="#a37c44" stroke-width="2.05" />
+<line x1="521.6666666666667" y1="28" x2="641.6666666666667" y2="28" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="581.6666666666667" y="60.86" font-size="29" fill="#765326" text-anchor="middle" font-weight="700">CDN</text>
+</g>
+<g id="part-service-3">
+<path d="M731.3000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="735.2500000000001" y1="77" x2="735.2500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M742.3000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="746.2500000000001" y1="77" x2="746.2500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M753.3000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="757.2500000000001" y1="77" x2="757.2500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M764.3000000000001 74h5.4v16l-1.05 1.7h-3.3l-1.05-1.7Z" fill="url(#gold)" stroke="#947747" stroke-width="0.85" />
+<line x1="768.2500000000001" y1="77" x2="768.2500000000001" y2="89" stroke="#f6e3b0" stroke-width="1.15" />
+<path d="M674.0000000000001 25H827.0000000000001l5 5v45l-5 5H674.0000000000001l-5 -5V30Z" fill="#c9b79a" stroke="#a37c44" stroke-width="1.6" />
+<path d="M674.0000000000001 22H827.0000000000001l5 5v44.5l-5 5H674.0000000000001l-5 -5V27Z" fill="url(#serviceChip)" stroke="#a37c44" stroke-width="2.05" />
+<line x1="679.0000000000001" y1="25" x2="822.0000000000001" y2="25" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<text x="750.5000000000001" y="59.07" font-size="25" data-rack-zh-size="29" fill="#765326" text-anchor="middle" font-weight="700" data-rack-label="Blockchain" data-rack-zh="区块链" data-rack-en-size="25">Blockchain</text>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<dl class="deck-points">
+  {% for point in include.points %}
+    {% assign point_zh = include.points_zh[forloop.index0] %}
+    <div>
+      <dt>{% include shared/localized.html zh=point_zh.title en=point.title %}</dt>
+      <dd>{% include shared/localized.html zh=point_zh.text en=point.text %}</dd>
+    </div>
+  {% endfor %}
+</dl>

@@ -1,4 +1,4 @@
-{% comment %}Shared gallery; description, images, and captions live in the calling page's front matter.{% endcomment %}
+{% comment %}Shared gallery; images and titles live in the calling page's front matter.{% endcomment %}
 {% assign parent_project = project_info %}
 {% assign project_card = site.data[page.parent_project].card %}
 <div class="container">
@@ -15,10 +15,10 @@
   <section class="emulator-section screenshot-gallery" aria-label="{{ page.title | escape }}">
     {% for screenshot in page.items %}
       <figure class="emulator-screenshot">
+        <figcaption><h2>{{ screenshot.title }}</h2></figcaption>
         <a href="{{ screenshot.image | relative_url }}" aria-label="{{ screenshot.title | escape }}">
           <img src="{{ screenshot.image | relative_url }}" alt="{{ screenshot.alt | escape }}" loading="lazy">
         </a>
-        <figcaption><h2>{{ screenshot.title }}</h2><p>{{ screenshot.description }}</p></figcaption>
       </figure>
     {% endfor %}
   </section>

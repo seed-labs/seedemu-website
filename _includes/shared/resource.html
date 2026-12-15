@@ -3,7 +3,7 @@
 <li class="emulator-resource">
   <span class="emulator-resource-type">{{ include.resource.type }}</span>
   <div>
-    <h3>{% if resource_url %}<a href="{{ resource_url | relative_url }}">{{ include.resource.title }}</a>{% else %}{{ include.resource.title }}{% endif %}</h3>
+    <h3>{% if resource_url %}<a href="{{ resource_url | relative_url }}"{% if include.resource.download %} download{% endif %}>{{ include.resource.title }}</a>{% else %}{{ include.resource.title }}{% endif %}</h3>
     <p>{{ include.resource.description }}</p>
     {% if include.resource.note %}
       <p class="emulator-resource-note">
@@ -14,7 +14,13 @@
       </p>
     {% endif %}
   </div>
-  {% if resource_url %}
+  {% if resource_url and include.resource.download %}
+    {% assign download_en = include.resource.title | prepend: 'Download ' %}
+    {% assign download_zh = include.resource.title | prepend: '下载 ' %}
+    <a href="{{ resource_url | relative_url }}" download aria-label="{{ download_en | escape }}" data-en-label="{{ download_en | escape }}" data-zh-label="{{ download_zh | escape }}">
+      {% include shared/localized.html zh="下载" en="Download" %} <i class="fa fa-download" aria-hidden="true"></i>
+    </a>
+  {% elsif resource_url %}
     <a href="{{ resource_url | relative_url }}" aria-label="Open {{ include.resource.title | escape }} ({{ include.resource.type }})">
       {% include shared/localized.html zh="打开" en="Open" %} {% include shared/icon.html name="external" %}
     </a>

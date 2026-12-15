@@ -1,0 +1,50 @@
+{% case include.kind %}
+{% when 'physical-scenes' %}
+  <section class="emuvista-scenes" aria-labelledby="emuvista-scenes-title">
+    <h3 id="emuvista-scenes-title">{% include shared/localized.html en="Physical world in the demo" zh="演示中的物理世界" %}</h3>
+    <div class="emuvista-scenes-grid">
+      <figure class="deck-figure">
+        {% assign city_image = '/assets/demo/emuvista/physical-city.webp' | relative_url %}
+        <a href="{{ city_image }}"><img src="{{ city_image }}" width="960" height="542" loading="lazy" decoding="async"
+          alt="City streets in the EmuVista physical world demo"
+          data-en-alt="City streets in the EmuVista physical world demo" data-zh-alt="EmuVista 物理世界演示中的城市街道"></a>
+      </figure>
+      <figure class="deck-figure">
+        {% assign resident_image = '/assets/demo/emuvista/resident-movement.webp' | relative_url %}
+        <a href="{{ resident_image }}"><img src="{{ resident_image }}" width="960" height="540" loading="lazy" decoding="async"
+          alt="A simulated resident moving along a street"
+          data-en-alt="A simulated resident moving along a street" data-zh-alt="仿真居民沿街道移动"></a>
+      </figure>
+      <figure class="deck-figure">
+        {% assign message_image = '/assets/demo/emuvista/resident-message.webp' | relative_url %}
+        <a href="{{ message_image }}"><img src="{{ message_image }}" width="960" height="540" loading="lazy" decoding="async"
+          alt="A resident checking a message on a phone"
+          data-en-alt="A resident checking a message on a phone" data-zh-alt="居民在街上用手机查看消息"></a>
+      </figure>
+    </div>
+  </section>
+{% when 'example-sources' %}
+  <ul class="emuvista-example-links">
+    <li>
+      <a href="https://github.com/seed-labs/emuvista/tree/main/examples/H99_virtual_world">
+        {% include shared/localized.html en="H99 virtual world" zh="H99 虚拟世界" %} {% include shared/icon.html name="external" %}
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/seed-labs/emuvista/tree/main/experiments/E99_virtual_world_with_agents">
+        {% include shared/localized.html en="E99 resident experiment" zh="E99 居民智能体实验" %} {% include shared/icon.html name="external" %}
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/seed-labs/emuvista/tree/main/examples/H00_mini_internet">
+        {% include shared/localized.html en="H00 network topology" zh="H00 网络拓扑" %} {% include shared/icon.html name="external" %}
+      </a>
+    </li>
+  </ul>
+{% when 'mirage' %}
+  <section class="emuvista-case-study" aria-labelledby="mirage-title">
+    <p class="emuvista-case-partner">{% include shared/localized.html en="Ant Group collaboration" zh="蚂蚁集团合作项目" %}</p>
+    <h3 id="mirage-title">{% include shared/localized.html en="Mirage: Enterprise honeypot" zh="Mirage：企业蜜罐" %}</h3>
+    <p>{% include shared/localized.html en="Mirage explores whether an isolated emulation of enterprise services and workflows can provide a realistic setting to observe suspicious interactions and evaluate honeypot defenses." zh="Mirage 探索在隔离环境中仿真企业应用与业务流程，用于观察可疑交互，评估企业蜜罐的防御效果。" %}</p>
+  </section>
+{% endcase %}

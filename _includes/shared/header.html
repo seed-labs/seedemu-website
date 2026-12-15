@@ -27,9 +27,8 @@
         <a href="{{ '/internet-emulator/' | relative_url }}"{% if active_project == 'internet' %} aria-current="page"{% endif %}>{{ site.data.internet.card.title | escape }}</a>
         <a href="{{ '/satellite/' | relative_url }}"{% if active_project == 'satellite' %} aria-current="page"{% endif %}>{{ site.data.satellite.card.title | escape }}</a>
         <a href="{{ '/blockchain/' | relative_url }}"{% if active_project == 'blockchain' %} aria-current="page"{% endif %}>{{ site.data.blockchain.card.title | escape }}</a>
-        <a href="{{ '/emuvista/' | relative_url }}"{% if active_project == 'emuvista' %} aria-current="page"{% endif %}>EmuVista</a>
         <a href="{{ '/yom/' | relative_url }}"{% if active_project == 'yom' %} aria-current="page"{% endif %}>{{ site.data.yom.card.title | escape }}</a>
-        <a href="{{ '/visualization/' | relative_url }}"{% if active_project == 'visualization' %} aria-current="page"{% endif %}>Visualization</a>
+        <a href="{{ site.data.visualization.card.url | relative_url }}"{% if active_project == 'visualization' %} aria-current="page"{% endif %}>{{ site.data.visualization.card.title | escape }}</a>
         {% assign resource_paths = '/papers/,/case-studies/,/examples/' | split: ',' %}
         <details class="portal-resources">
           <summary{% if resource_paths contains page.url %} class="is-current"{% endif %}>Resources<span class="portal-resources-chevron" aria-hidden="true"></span></summary>

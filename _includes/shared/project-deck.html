@@ -6,7 +6,7 @@
       <div class="deck-navigation-links">
         <a href="#overview" aria-current="location">Overview</a>
         {% for slide in page.deck_sections %}
-          <a href="#{{ slide.id }}">{{ slide.nav | escape }}</a>
+          {% if slide.nav %}<a href="#{{ slide.id }}">{{ slide.nav | escape }}</a>{% endif %}
         {% endfor %}
         <a class="deck-mobile-resources" href="#resources">Resources</a>
       </div>
@@ -20,6 +20,12 @@
       <p class="deck-cover-category">{% include shared/localized.html zh=deck_zh.category en=page.category %}</p>
       <h1 id="project-title">{% include shared/localized.html zh=page_title_zh en=page.title %}</h1>
       <p class="deck-cover-description">{% include shared/localized.html zh=deck_zh.description en=page.description %}</p>
+      {% if page.deck_repository_action and page.repository_url %}
+        <a class="deck-cover-action" href="{{ page.repository_url | escape }}">
+          <i class="fa fa-github" aria-hidden="true"></i>
+          {% include shared/localized.html zh="查看 GitHub 仓库" en="View on GitHub" %}
+        </a>
+      {% endif %}
     </div>
   </section>
 
@@ -28,34 +34,45 @@
       {% for slide in page.deck_sections %}
         {% assign slide_zh = deck_zh.sections[slide.id] %}
         <section id="{{ slide.id }}" class="deck-section" aria-labelledby="{{ slide.id }}-title">
-          <div class="deck-slide{% if slide.figure and slide.points and slide.figure.wide != true %} deck-slide-with-figure{% endif %}">
+          <div class="deck-slide{% if slide.figure.side_by_side or slide.figure and slide.points and slide.figure.wide != true %} deck-slide-with-figure{% endif %}">
             <div class="deck-slide-copy">
               <h2 id="{{ slide.id }}-title">{% include shared/localized.html zh=slide_zh.title en=slide.title %}</h2>
-              <p class="deck-lead">{% include shared/localized.html zh=slide_zh.lead en=slide.lead %}</p>
-              {% if slide.points %}
-                <dl class="deck-points">
-                  {% for point in slide.points %}
-                    {% assign point_zh = slide_zh.points[forloop.index0] %}
-                    <div>
-                      <dt>{% include shared/localized.html zh=point_zh.title en=point.title %}</dt>
-                      <dd>{% include shared/localized.html zh=point_zh.text en=point.text %}</dd>
-                    </div>
+              {% if slide.lead %}<p class="deck-lead">{% include shared/localized.html zh=slide_zh.lead en=slide.lead %}</p>{% endif %}
+              {% if slide.points and slide.points_after_figure != true %}
+                {% include shared/deck-points.html points=slide.points points_zh=slide_zh.points %}
+              {% endif %}
+              {% if slide.steps %}
+                <ol class="deck-steps">
+                  {% for step in slide.steps %}
+                    {% assign step_zh = slide_zh.steps[forloop.index0] %}
+                    <li>
+                      <strong>{% include shared/localized.html zh=step_zh.title en=step.title %}</strong>
+                      <p>{% include shared/localized.html zh=step_zh.text en=step.text %}</p>
+                    </li>
                   {% endfor %}
-                </dl>
+                </ol>
               {% endif %}
             </div>
             {% if slide.figure %}
-              {% assign figure_url = slide.figure.src_en | default: slide.figure.src | relative_url %}
-              <figure class="deck-figure{% if slide.figure.portrait %} deck-figure-portrait{% endif %}">
-                <a href="{{ figure_url }}"{% if slide.figure.src_en %} data-zh-image="{{ slide.figure.src | relative_url }}" data-en-image="{{ figure_url }}"{% endif %}>
-                  <img src="{{ figure_url }}" alt="{{ slide.figure.alt | escape }}"
-                    data-zh-alt="{{ slide_zh.figure.alt | default: slide.figure.alt | escape }}" data-en-alt="{{ slide.figure.alt | escape }}"
-                    width="{{ slide.figure.width }}" height="{{ slide.figure.height }}" loading="lazy" decoding="async">
-                </a>
-                <figcaption>{% include shared/localized.html zh=slide_zh.figure.caption en=slide.figure.caption %}</figcaption>
-              </figure>
+              {% if slide.figure.summary %}
+                <details class="deck-diagram">
+                  <summary>{% include shared/localized.html zh=slide_zh.figure.summary en=slide.figure.summary %}</summary>
+                  {% include shared/deck-figure.html figure=slide.figure figure_zh=slide_zh.figure %}
+                </details>
+              {% else %}
+                {% include shared/deck-figure.html figure=slide.figure figure_zh=slide_zh.figure %}
+              {% endif %}
             {% endif %}
           </div>
+          {% if slide.points and slide.points_after_figure %}
+            {% include shared/deck-points.html points=slide.points points_zh=slide_zh.points %}
+          {% endif %}
+          {% if page.blockchain_demo and slide.demo %}
+            {% include blockchain-demo/section.html kind=slide.demo %}
+          {% endif %}
+          {% if page.internet_demo and slide.demo %}
+            {% include internet-demo/section.html kind=slide.demo %}
+          {% endif %}
           {% if slide.metrics %}
             <dl class="deck-metrics">
               {% for metric in slide.metrics %}
@@ -66,6 +83,42 @@
                 </div>
               {% endfor %}
             </dl>
+          {% endif %}
+          {% if page.emuvista_demo and slide.demo %}
+            {% include emuvista-demo/section.html kind=slide.demo %}
+          {% endif %}
+          {% if slide.demo == 'link-selection' %}
+            <div class="deck-recordings">
+              <div class="deck-recording" data-clip="link-selection">
+                <div data-clip-stage role="img" aria-label="Link selection model demonstration"
+                  data-en-label="Link selection model demonstration" data-zh-label="连接模型切换示意">
+                  <canvas width="1920" height="1080" aria-hidden="true"></canvas>
+                  <img hidden data-brand="skyseed" src="{{ '/assets/demo/skyseed/brand-seed.png' | relative_url }}" alt="">
+                  <img hidden data-brand="lab" src="{{ '/assets/demo/skyseed/brand-lab.png' | relative_url }}" alt="">
+                </div>
+                {% include shared/clip-controls.html duration=7.8 %}
+              </div>
+            </div>
+          {% endif %}
+          {% if slide.recordings %}
+            <div class="deck-recordings">
+              {% for recording in slide.recordings %}
+                <figure class="deck-recording">
+                  <video controls playsinline preload="none" width="1280" height="720"
+                    src="{{ recording.src_en | default: recording.src | relative_url }}"
+                    poster="{{ recording.poster_en | default: recording.poster | relative_url }}"
+                    {% if recording.src_en %}
+                      data-en-video="{{ recording.src_en | relative_url }}" data-zh-video="{{ recording.src | relative_url }}"
+                      data-en-poster="{{ recording.poster_en | default: recording.poster | relative_url }}" data-zh-poster="{{ recording.poster | relative_url }}"
+                    {% endif %}
+                    aria-label="{{ recording.title | escape }}"
+                    data-en-label="{{ recording.title | escape }}" data-zh-label="{{ recording.title_zh | default: recording.title | escape }}"></video>
+                </figure>
+              {% endfor %}
+            </div>
+          {% endif %}
+          {% if slide.note %}
+            <p class="deck-followup">{% include shared/localized.html zh=slide_zh.note en=slide.note %}</p>
           {% endif %}
           {% if slide.table %}
             <table class="deck-table">

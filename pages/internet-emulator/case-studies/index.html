@@ -7,13 +7,15 @@ description_zh: 互联网仿真器在科研、教学与可重复实验中的应�
 parent_project: internet
 nav_key: internet
 description: Applications of the Internet Emulator in research, education, and reproducible experiments.
-items:
-- type: LAB
-  title: Visualizing worm propagation
-  description: The HotNets 2022 paper describes a classroom experiment with 275 containers.
-    Students study how a simplified Morris worm spreads through an emulated Internet,
-    using the Map tool to observe propagation.
-  url: https://seedsecuritylabs.org/emulator/hotnets_2022.pdf#page=6
+internet_demo: true
 ---
-{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
-{% include shared/resource-page.html %}
+<div class="container internet-resource-page">
+  {% include internet-demo/resource-header.html %}
+  {% for area in site.data.internet.demo.applications %}
+    <section class="internet-resource-section" id="{{ area.id }}">
+      <h2>{% include shared/localized.html en=area.title zh=area.title_zh %}</h2>
+      <p>{% include shared/localized.html en=area.description zh=area.description_zh %}</p>
+      <a class="internet-text-link" href="{{ area.example_url | relative_url }}">{% include shared/localized.html en=area.example_title zh=area.example_title_zh %} {% include shared/icon.html name="arrow" %}</a>
+    </section>
+  {% endfor %}
+</div>

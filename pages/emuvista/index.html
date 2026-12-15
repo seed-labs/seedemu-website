@@ -9,9 +9,9 @@ description: An open-source virtual world for AI agents built on SEED. Agents us
   and repeat social, economic, and security experiments.
 resource_groups: repository
 repository_url: https://github.com/seed-labs/emuvista
+emuvista_demo: true
 deck_sections:
   - id: world
-    nav: Digital World
     title: A virtual society with real digital services
     lead: Containerized DNS, email, chat, file sharing, banking, payments, and
       marketplaces run as real software on the SEED network. Services have
@@ -27,26 +27,40 @@ deck_sections:
       width: 1268
       height: 714
       alt: Illustration of agents using banking, payments, messaging, and social services in a SEED network
-      caption: Agents use networked services with their own account and transaction state.
   - id: agents
-    nav: Agents
-    title: Independent agents in a shared environment
-    lead: Agent Service deploys and manages agents in separate containers. Each
-      agent can have its own identity, background, goals, memory, and behavior.
+    nav: Architecture
+    title: How EmuVista fits together
+    lead: Four components connect each agent's identity and decisions to a shared digital and physical world.
+    points_after_figure: true
     points:
-      - title: Reason and act
-        text: Language models make decisions. Browsers, APIs, commands, and environment interfaces let agents act in the virtual world.
-      - title: Observe the process
-        text: Monitoring tools record intentions, tool calls, outcomes, and runtime state for analysis.
+      - title: Agent Soul
+        text: The current design draws on behavioral theory and real-world data to model values, memory, and types of needs. These mechanisms shape each agent's priorities and behavior.
+      - title: Agent runtime
+        text: Agent Service runs each agent in a separate container. A language model chooses actions through tools such as browsers and APIs. Researchers can inspect tool calls and outcomes.
+      - title: Digital world
+        text: SEED Services and Bundles deploy and connect real open-source applications. Current examples include email, chat, banking, payments, online shops, cloud storage, stock trading, and domain services.
+      - title: Physical world
+        text: In the current design, Python maintains the map and world state, and agents interact directly with that layer. Unreal Engine visualizes the scene and evaluates the outcomes of physical interactions.
     figure:
       src: /assets/images/emuvista/agent-architecture.jpg
       src_en: /assets/images/emuvista/agent-architecture-en.webp
+      wide: true
       width: 1268
       height: 714
       alt: Agent Service and language models connected to independently configured agents, tools, and digital and physical worlds
-      caption: Agent Service keeps agent configuration separate from the shared environment.
+    demo: physical-scenes
+  - id: scale
+    nav: Scale
+    title: Scale of the virtual world
+    lead: H99 combines applications on a routed SEED network. E99 adds residents with distinct personas. These example configurations provide a baseline for larger experiments.
+    points:
+      - title: Network topology
+        text: The full SEED topology includes five transit autonomous systems, twelve stub autonomous systems, and a company campus network. A compact topology is available for smaller experiments.
+      - title: Planned scale
+        text: The goal is to support 1,000+ agents and 100+ types of physical-world buildings and digital services combined. Planned scenarios combine places such as banks, shops, and government offices with services such as email, payments, banking, shopping, and chat.
+    demo: example-sources
   - id: research
-    nav: Research
+    nav: Case Studies
     title: Research across a virtual society
     lead: Researchers can vary agent roles and world conditions independently to
       compare outcomes across social, economic, and organizational scenarios.
@@ -63,5 +77,5 @@ deck_sections:
       width: 1268
       height: 714
       alt: Four research areas covering social behavior, economics, agent evaluation, and security
-      caption: Examples of the research questions EmuVista supports.
+    demo: mirage
 ---

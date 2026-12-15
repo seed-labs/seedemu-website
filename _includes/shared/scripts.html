@@ -3,3 +3,15 @@
 <script src="{{ '/js/site.js' | relative_url }}" defer></script>
 <script src="{{ '/js/site-language.js' | relative_url }}" defer></script>
 {% if include.examples %}<script src="{{ '/js/examples.js' | relative_url }}" defer></script>{% endif %}
+{% if page.animation_player %}
+  <script src="{{ '/js/clip-player.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  {% if page.project == 'satellite' %}
+    <script src="{{ '/js/skyseed-link-selection.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  {% elsif page.internet_demo %}
+    <script src="{{ '/js/internet-architecture-scenes.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+    {% if page.animation_player == 'videos' %}<script src="{{ '/js/internet-deployment.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+  {% endif %}
+{% endif %}
+{% if page.internet_demo %}
+  <script src="{{ '/js/internet-demo.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% endif %}

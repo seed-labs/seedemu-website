@@ -53,6 +53,8 @@
 .deck-cover-category { color: #c9eee4; font-size: 14px; font-weight: 700; }
 .is-portal .deck-cover h1 { margin-block: 12px 16px; font-size: 52px; overflow-wrap: anywhere; }
 .deck-cover-description { max-width: 640px; margin-inline: auto; color: #f2f7f6; font-size: 18px; line-height: 1.6; text-wrap: pretty; }
+.deck-cover-action { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; margin-top: 20px; padding: 8px 14px; border: 1px solid #c9eee4; border-radius: 6px; color: #f2f7f6; font-size: 14px; font-weight: 650; }
+.deck-cover-action:hover { background: rgb(255 255 255 / 12%); }
 
 .is-portal .deck-grid {
   --deck-column-gap: calc(40px + var(--deck-wide-space));
@@ -77,7 +79,27 @@
 .deck-figure a { display: block; }
 .deck-figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .deck-figure-portrait { width: min(100%, 380px); margin-inline: auto; }
-.deck-figure figcaption { margin-top: 9px; color: var(--muted); font-size: 13px; }
+.deck-steps { max-width: 72ch; margin: 20px 0 0; padding-inline-start: 24px; }
+.deck-steps li { padding: 10px 0 10px 4px; border-bottom: 1px solid var(--line); }
+.deck-steps li::marker { color: var(--accent); font-weight: 700; }
+.deck-steps p { margin: 3px 0 0; color: var(--muted); }
+.deck-diagram { margin-top: 20px; }
+.deck-diagram summary { width: fit-content; padding-block: 8px; cursor: pointer; color: var(--accent); font-weight: 650; }
+.deck-diagram .deck-figure { width: min(100%, 560px); margin: 14px 0 0; }
+.deck-recordings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 24px; }
+.deck-recording { min-width: 0; margin: 0; }
+.deck-recording:only-child { grid-column: 1 / -1; max-width: 860px; }
+.deck-followup { max-width: 72ch; margin-top: 22px; color: var(--muted); }
+.deck-recording video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #10181a;
+}
 
 .deck-metrics {
   display: grid;
@@ -150,6 +172,7 @@
   .is-portal .deck-section h2 { font-size: 28px; }
   .deck-lead { font-size: 16px; }
   .deck-points, .deck-slide-with-figure .deck-points { grid-template-columns: 1fr; gap: 12px; }
+  .deck-recordings { grid-template-columns: 1fr; }
   .deck-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .deck-metrics dd { font-size: 24px; }
   .deck-table { font-size: 13px; }

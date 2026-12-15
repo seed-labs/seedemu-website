@@ -3,12 +3,28 @@ permalink: /blockchain/screenshots/
 layout: default
 title: Screenshots
 title_zh: 项目截图
-description_zh: 区块链仿真器的截图与说明。
+description_zh: 来自 ChainSEED 论文附录的工具与应用截图。
 parent_project: blockchain
 nav_key: blockchain
-description: Screenshots and short explanations of the Blockchain Emulator.
-items: []
+description: Monitoring and application screenshots from the ChainSEED paper.
 ---
-{% comment %}Edit the gallery description and screenshot items above.{% endcomment %}
-{% assign project_info = site.pages | where: 'project', page.parent_project | first %}
-{% include shared/screenshots.html %}
+<div class="container">
+  {% include blockchain-demo/breadcrumb.html %}
+  <section class="emulator-intro">
+    <h1>{% include shared/localized.html zh=page.title_zh en=page.title %}</h1>
+    <p class="emulator-description">{% include shared/localized.html zh=page.description_zh en=page.description %} <a href="https://arxiv.org/abs/2610.31188">arXiv:2610.31188</a></p>
+  </section>
+  <section class="emulator-section screenshot-gallery" aria-label="{{ page.title | escape }}">
+    {% for figure in site.data.blockchain.figures %}
+      <figure class="emulator-screenshot">
+        <figcaption>
+          <h2>{% include shared/localized.html zh=figure.title_zh en=figure.title %}</h2>
+        </figcaption>
+        <a href="{{ figure.image | relative_url }}">
+          <img src="{{ figure.image | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}"
+            alt="{{ figure.description | escape }}" data-en-alt="{{ figure.description | escape }}" data-zh-alt="{{ figure.description_zh | escape }}" loading="lazy" decoding="async">
+        </a>
+      </figure>
+    {% endfor %}
+  </section>
+</div>

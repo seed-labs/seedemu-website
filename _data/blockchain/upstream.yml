@@ -1,0 +1,11 @@
+repository: https://github.com/seed-labs/chain-seed
+branch: main
+example_groups:
+  - title: Ethereum
+    directory: ethereum
+  - title: Monero
+    directory: monero
+  - title: Solana
+    directory: solana
+  - title: Chainlink
+    directory: chainlink
